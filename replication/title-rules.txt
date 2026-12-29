@@ -1,0 +1,26 @@
+Heuristic title exclusions after DBLP retrieval
+
+Apply the following normalization to titles and search terms for substring matching.
+
+def normalize(text: str) -> str:
+    """Lowercase and strip all non-alphanumeric characters."""
+    return re.sub(r'[^a-z0-9]', '', text.lower())
+
+The function uses Python's re module. Each leaf is a literal substring.
+Quotation marks delimit phrases. The vertical bar means OR and the
+ampersand means AND. Parentheses group conditions. Exclude a record if
+any of the six rules matches. Count each excluded record once.
+
+1. (linear | bipartite) & "multi agent"
+2. (FDI & attack) | "false data injection"
+3. (deception | DoS | denial-of-service) & attack & "multi agent"
+4. (consensus | distributed | "event triggered" | synchroniz | resilient | control) & "multi agent"
+5. "finite time" | "fixed time" | "prescribed time"
+6. "reinforcement learning"
+
+For example, "multi-agent" and "multi agent" both yield "multiagent".
+Rule 1 requires this string together with "linear" or "bipartite".
+
+Of 4,366 retrieved records, 776 matched at least one rule and 3,590
+remained. We found no erroneous exclusions in a random sample of 258
+of the 776 excluded records.

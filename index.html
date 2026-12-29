@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Testing and Evaluating LLM-Based Agents</title>
+<meta name="author" content="Bo Yang, Fazle Rabbi, Zeyang Ma, Jinqiu Yang">
+<meta name="description" content="Explore a survey of 547 primary studies on testing and evaluating LLM-based agents. Search benchmarks, testing methods and empirical findings.">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css?v=9">
+<script defer src="./app.js?v=9"></script>
+</head>
+<body>
+<a href="#content" class="skip">Skip to content</a>
+<header><div class="wrap head">
+<a class="brand" href="#overview">Agent Testing</a>
+<nav id="nav" aria-label="Main">
+<a href="#overview">Overview</a>
+<a href="#papers">Papers</a>
+<a href="#benchmarks">Benchmarks</a>
+<a href="#methods">Testing Methods</a>
+<a href="#studies">Empirical Studies</a>
+<a href="#replication">Replication</a>
+</nav>
+<div class="actions">
+<button data-do="search" type="button" class="iconbtn" aria-label="Search all papers" title="Search all papers (/)"></button>
+<a class="btn outline" href="./data/survey.json" download="survey.json" aria-label="Download survey data (JSON)" title="Download survey data (JSON)"><span>Data</span></a>
+<button data-do="menu" type="button" class="iconbtn" aria-controls="nav" aria-expanded="false" aria-label="Navigation menu"></button>
+</div>
+</div></header>
+<main id="content" tabindex="-1">
+<div id="main"><p class="wrap loading">Loading the survey…</p></div>
+<div id="study-selection" class="wrap catalog replication" hidden>
+  <h1>Replication</h1>
+  <p class="intro">Study selection materials for Section 3 of the survey.</p>
+  <section id="selection.csv" tabindex="-1" aria-labelledby="selection-title">
+    <div class="row">
+      <h2 id="selection-title">Study selection <span>selection.csv</span></h2>
+      <a class="file-link" href="./replication/selection.csv" download="selection.csv" aria-label="Download selection.csv">Download</a>
+    </div>
+    <div class="table-scroll" data-file="selection.csv">Loading…</div>
+    <p id="selection-note">Each total includes the changes from that stage. Blank cells mean the operation did not apply.</p>
+  </section>
+  <h2>Methods and materials</h2>
+  <div class="material">
+    <details id="dblp.rq">
+      <summary>DBLP query <span>dblp.rq</span></summary>
+      <div data-file="dblp.rq">Loading…</div>
+    </details>
+    <a class="file-link" href="./replication/dblp.rq" download="dblp.rq" aria-label="Download dblp.rq">Download</a>
+  </div>
+  <div class="material">
+    <details id="title-rules.txt">
+      <summary>Title filtering rules <span>title-rules.txt</span></summary>
+      <div data-file="title-rules.txt">Loading…</div>
+    </details>
+    <a class="file-link" href="./replication/title-rules.txt" download="title-rules.txt" aria-label="Download title-rules.txt">Download</a>
+  </div>
+  <div class="material">
+    <details id="screening-prompt.txt">
+      <summary>Screening prompt <span>screening-prompt.txt</span></summary>
+      <div data-file="screening-prompt.txt">Loading…</div>
+    </details>
+    <a class="file-link" href="./replication/screening-prompt.txt" download="screening-prompt.txt" aria-label="Download screening-prompt.txt">Download</a>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><span>Testing and Evaluating LLM-Based Agents</span><a href="./data/survey.json" download="survey.json">Download survey data (JSON)</a></div></footer>
+<dialog id="popup" aria-labelledby="dialog-heading"></dialog>
+</body>
+</html>

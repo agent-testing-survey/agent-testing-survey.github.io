@@ -1,0 +1,8 @@
+stage,retained_or_total,removed,added
+DBLP retrieval,4366,,
+Heuristic filtering,3590,776,
+Deduplication,3309,281,
+Citation filtering,1460,1849,
+LLM screening and manual confirmation of maybe cases,551,909,
+Full-text review,422,129,
+Backward snowballing (two rounds combined),547,,125

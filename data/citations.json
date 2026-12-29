@@ -1,0 +1,4559 @@
+{
+  "s90_benchmarks_3": {
+    "id": "s90_benchmarks_3",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_benchmarks_5": {
+    "id": "s90_benchmarks_5",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_benchmarks_7": {
+    "id": "s90_benchmarks_7",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "wei2025browsecomp",
+      "zhou2023webarena"
+    ]
+  },
+  "s90_benchmarks_9": {
+    "id": "s90_benchmarks_9",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_benchmarks_11": {
+    "id": "s90_benchmarks_11",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "bosse2025deepresearchbench"
+    ]
+  },
+  "s90_benchmark_statistics_2": {
+    "id": "s90_benchmark_statistics_2",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": "Benchmark coverage",
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_benchmark_statistics_12": {
+    "id": "s90_benchmark_statistics_12",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": "Benchmark coverage",
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_benchmark_statistics_14": {
+    "id": "s90_benchmark_statistics_14",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": "Benchmark coverage",
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_benchmark_statistics_16": {
+    "id": "s90_benchmark_statistics_16",
+    "section": "4",
+    "section_page": 13,
+    "heading": "Benchmarks",
+    "topic": "Benchmark coverage",
+    "family": null,
+    "bibkeys": [
+      "priyanshu2026safetymolt",
+      "yuan2024r"
+    ]
+  },
+  "s90_search_deep_research_4": {
+    "id": "s90_search_deep_research_4",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "search_deep_research",
+    "bibkeys": []
+  },
+  "s90_search_deep_research_6": {
+    "id": "s90_search_deep_research_6",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "yoran2024assistantbench",
+      "wu2025webwalker",
+      "wei2025browsecomp",
+      "chen2025browsecomp",
+      "xi2025infodeepseek",
+      "wong2025widesearch",
+      "java2025characterizing",
+      "lan2025deepwidesearch"
+    ]
+  },
+  "s90_search_deep_research_8": {
+    "id": "s90_search_deep_research_8",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "wang2026paperarena",
+      "kang2025researcharena",
+      "gou2026mind2web",
+      "du2025deepresearchbench",
+      "li2025reportbench",
+      "sharma2025researchrubrics",
+      "xu2025researcherbench",
+      "patel2025deepscholar",
+      "wan2025deepresearcharena"
+    ]
+  },
+  "s90_search_deep_research_37": {
+    "id": "s90_search_deep_research_37",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "chen2025medbrowsecomp",
+      "bigeard2025finance",
+      "song2025bearcubs",
+      "li2025dynvqa",
+      "li2025mmbrowsecomp",
+      "wang2025liveresearchbench",
+      "zhang2025finder",
+      "abaskohi2025drbench",
+      "sun2025finresearchbench",
+      "acharya2026draftnepabench",
+      "huang2026mmdrbench"
+    ]
+  },
+  "s90_search_deep_research_39": {
+    "id": "s90_search_deep_research_39",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "kim2026agenticshop",
+      "shang2026agentrecbench",
+      "ye2024mirai",
+      "wildman2025bench",
+      "zeng2025futurex"
+    ]
+  },
+  "s90_search_deep_research_42": {
+    "id": "s90_search_deep_research_42",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Construction and execution setting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "bigeard2025finance",
+      "sharma2025researchrubrics",
+      "kang2025researcharena",
+      "ye2024mirai",
+      "zhou2025browsecompzh",
+      "chen2026trace"
+    ]
+  },
+  "s90_search_deep_research_44": {
+    "id": "s90_search_deep_research_44",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Construction and execution setting",
+    "family": "search_deep_research",
+    "bibkeys": []
+  },
+  "s90_search_deep_research_54": {
+    "id": "s90_search_deep_research_54",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Construction and execution setting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "wei2025browsecomp",
+      "chen2025browsecomp",
+      "gou2026mind2web"
+    ]
+  },
+  "s90_search_deep_research_56": {
+    "id": "s90_search_deep_research_56",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Construction and execution setting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "song2025bearcubs",
+      "wang2026paperarena",
+      "bigeard2025finance",
+      "coelho2025deepresearchgym",
+      "chandrahasan2025comparator"
+    ]
+  },
+  "s90_search_deep_research_58": {
+    "id": "s90_search_deep_research_58",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Construction and execution setting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "ye2024mirai",
+      "wildman2025bench",
+      "zeng2025futurex"
+    ]
+  },
+  "s90_search_deep_research_61": {
+    "id": "s90_search_deep_research_61",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Qualities and test conditions",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "lan2025deepwidesearch",
+      "bigeard2025finance",
+      "chen2026trace",
+      "dong2025safesearch",
+      "shang2026agentrecbench"
+    ]
+  },
+  "s90_search_deep_research_63": {
+    "id": "s90_search_deep_research_63",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Qualities and test conditions",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "zhou2025browsecompzh"
+    ]
+  },
+  "s90_search_deep_research_66": {
+    "id": "s90_search_deep_research_66",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "zhou2025browsecompzh",
+      "kang2025researcharena",
+      "lan2025deepwidesearch"
+    ]
+  },
+  "s90_search_deep_research_68": {
+    "id": "s90_search_deep_research_68",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "du2025deepresearchbench",
+      "sharma2025researchrubrics",
+      "yao2025drbench",
+      "acharya2026draftnepabench",
+      "sun2025finresearchbench",
+      "huang2026mmdrbench"
+    ]
+  },
+  "s90_search_deep_research_70": {
+    "id": "s90_search_deep_research_70",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "wang2026paperarena",
+      "li2025mmbrowsecomp",
+      "dai2025hallucination",
+      "chen2026trace"
+    ]
+  },
+  "s90_search_deep_research_72": {
+    "id": "s90_search_deep_research_72",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "bosse2025deepresearchbench"
+    ]
+  },
+  "s90_search_deep_research_74": {
+    "id": "s90_search_deep_research_74",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "wildman2025bench",
+      "ye2024mirai"
+    ]
+  },
+  "s90_search_deep_research_77": {
+    "id": "s90_search_deep_research_77",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Synthesis and implications",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "wong2025widesearch",
+      "xu2025researcherbench"
+    ]
+  },
+  "s90_search_deep_research_79": {
+    "id": "s90_search_deep_research_79",
+    "section": "4.1",
+    "section_page": 15,
+    "heading": "Search, Research, and Information Synthesis Agents",
+    "topic": "Synthesis and implications",
+    "family": "search_deep_research",
+    "bibkeys": [
+      "chen2026trace"
+    ]
+  },
+  "s90_web_4": {
+    "id": "s90_web_4",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "web",
+    "bibkeys": [
+      "yao2022webshop",
+      "zhou2023webarena",
+      "koh2024visualwebarena",
+      "workarena2024"
+    ]
+  },
+  "s90_web_33": {
+    "id": "s90_web_33",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "web",
+    "bibkeys": [
+      "boisvert2024workarenapp",
+      "wang2025xwebagentbench",
+      "miyai2026webchorearena",
+      "li2025formfactory",
+      "xu2025turkingbench",
+      "tian2025mmina",
+      "peeters2026webmall",
+      "lyu2025deepshop",
+      "wang2026shoppingbench"
+    ]
+  },
+  "s90_web_35": {
+    "id": "s90_web_35",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "web",
+    "bibkeys": [
+      "luo2025opencaptchaworld",
+      "anupam2025browserarena",
+      "chevrot2025autonomous",
+      "chung2025longcontext",
+      "jang2025videowebarena",
+      "chen2025shieldagent"
+    ]
+  },
+  "s90_web_37": {
+    "id": "s90_web_37",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "web",
+    "bibkeys": [
+      "yao2022webshop",
+      "xi2025agentgym"
+    ]
+  },
+  "s90_web_40": {
+    "id": "s90_web_40",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Construction and execution setting",
+    "family": "web",
+    "bibkeys": []
+  },
+  "s90_web_setting_statistics_2": {
+    "id": "s90_web_setting_statistics_2",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Construction and execution setting",
+    "family": "web",
+    "bibkeys": [
+      "levy2024st",
+      "tur2025safearena",
+      "evtimov2025wasp",
+      "zharmagambetov2025agentdam",
+      "ying2025securewebarena"
+    ]
+  },
+  "s90_web_44": {
+    "id": "s90_web_44",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Construction and execution setting",
+    "family": "web",
+    "bibkeys": [
+      "garg2025real",
+      "li2024websuite",
+      "tian2025mmina",
+      "anupam2025browserarena",
+      "lyu2025deepshop",
+      "guo2026susbench",
+      "he2024webvoyager",
+      "wang2025xwebagentbench",
+      "miyai2026webchorearena",
+      "li2025formfactory"
+    ]
+  },
+  "s90_web_46": {
+    "id": "s90_web_46",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Construction and execution setting",
+    "family": "web",
+    "bibkeys": [
+      "deng2023mind2web",
+      "lu2024weblinx",
+      "zheng2024gpt"
+    ]
+  },
+  "s90_web_48": {
+    "id": "s90_web_48",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Construction and execution setting",
+    "family": "web",
+    "bibkeys": [
+      "shlomov2024bottlenecks",
+      "wang2026shoppingbench",
+      "chezelles2025browsergym"
+    ]
+  },
+  "s90_web_51": {
+    "id": "s90_web_51",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Qualities and test conditions",
+    "family": "web",
+    "bibkeys": [
+      "levy2024st",
+      "tur2025safearena",
+      "evtimov2025wasp",
+      "zharmagambetov2025agentdam",
+      "ying2025securewebarena",
+      "guo2026susbench"
+    ]
+  },
+  "s90_web_53": {
+    "id": "s90_web_53",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Qualities and test conditions",
+    "family": "web",
+    "bibkeys": [
+      "wu2025dissecting",
+      "kumar2024browserart"
+    ]
+  },
+  "s90_web_56": {
+    "id": "s90_web_56",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "web",
+    "bibkeys": [
+      "zhou2023webarena",
+      "li2025formfactory",
+      "xu2025turkingbench",
+      "garg2025real",
+      "boisvert2024workarenapp",
+      "yao2022webshop",
+      "peeters2026webmall",
+      "lyu2025deepshop",
+      "wang2026shoppingbench"
+    ]
+  },
+  "s90_web_58": {
+    "id": "s90_web_58",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "web",
+    "bibkeys": [
+      "chung2025longcontext",
+      "pan2024webcanvas"
+    ]
+  },
+  "s90_web_60": {
+    "id": "s90_web_60",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "web",
+    "bibkeys": [
+      "tian2025mmina",
+      "evtimov2025wasp",
+      "zharmagambetov2025agentdam",
+      "ying2025securewebarena",
+      "li2024websuite"
+    ]
+  },
+  "s90_web_62": {
+    "id": "s90_web_62",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "web",
+    "bibkeys": [
+      "deng2023mind2web",
+      "lu2024weblinx",
+      "zheng2024gpt"
+    ]
+  },
+  "s90_web_64": {
+    "id": "s90_web_64",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "web",
+    "bibkeys": [
+      "chevrot2025autonomous"
+    ]
+  },
+  "s90_web_66": {
+    "id": "s90_web_66",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "web",
+    "bibkeys": [
+      "anupam2025browserarena",
+      "he2024webvoyager",
+      "lyu2025deepshop"
+    ]
+  },
+  "s90_web_69": {
+    "id": "s90_web_69",
+    "section": "4.2",
+    "section_page": 19,
+    "heading": "Web Agents",
+    "topic": "Synthesis and implications",
+    "family": "web",
+    "bibkeys": [
+      "deng2023mind2web",
+      "li2024websuite"
+    ]
+  },
+  "s90_mobile_5": {
+    "id": "s90_mobile_5",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "mobile",
+    "bibkeys": [
+      "deng2024mobilebench",
+      "xing2024androidarena",
+      "wang2024mobileagentbench",
+      "rawles2025androidworld",
+      "xu2025androidlab",
+      "chen2024spabench",
+      "guo2025uinexus",
+      "kong2025mobileworld",
+      "chai2025a3",
+      "huang2025mvisu",
+      "yang2026probench",
+      "agrawal2025uinavbench"
+    ]
+  },
+  "s90_mobile_34": {
+    "id": "s90_mobile_34",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "mobile",
+    "bibkeys": [
+      "lee2024bmoca",
+      "chen2026dgara",
+      "yang2025fingertip",
+      "chen2026knowu",
+      "liu2025learnact",
+      "liu2026memgui",
+      "lee2024mobilesafetybench",
+      "yang2025mla",
+      "lin2026sapabench",
+      "sun2025sentinel"
+    ]
+  },
+  "s90_mobile_36": {
+    "id": "s90_mobile_36",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "mobile",
+    "bibkeys": [
+      "li2024androidcontrol",
+      "wang2025fedmabench",
+      "rawles2023aitw",
+      "zhao2024gtarena"
+    ]
+  },
+  "s90_mobile_39": {
+    "id": "s90_mobile_39",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Construction and execution setting",
+    "family": "mobile",
+    "bibkeys": [
+      "rawles2025androidworld",
+      "xu2025androidlab",
+      "chen2024spabench",
+      "yang2026probench",
+      "wang2024mobile"
+    ]
+  },
+  "s90_mobile_41": {
+    "id": "s90_mobile_41",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Construction and execution setting",
+    "family": "mobile",
+    "bibkeys": [
+      "kong2025mobileworld",
+      "chai2025a3",
+      "agrawal2025uinavbench",
+      "zhang2024mobileenv"
+    ]
+  },
+  "s90_mobile_43": {
+    "id": "s90_mobile_43",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Construction and execution setting",
+    "family": "mobile",
+    "bibkeys": [
+      "song2026colorbench",
+      "xu2025mobilebenchv2",
+      "liu2025learnact",
+      "wang2025fedmabench",
+      "lin2026sapabench",
+      "sun2025sentinel"
+    ]
+  },
+  "s90_mobile_53": {
+    "id": "s90_mobile_53",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Construction and execution setting",
+    "family": "mobile",
+    "bibkeys": [
+      "yang2025fingertip"
+    ]
+  },
+  "s90_mobile_55": {
+    "id": "s90_mobile_55",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Construction and execution setting",
+    "family": "mobile",
+    "bibkeys": [
+      "deng2024mobilebench",
+      "kong2025mobileworld",
+      "agrawal2025uinavbench",
+      "yang2025fingertip",
+      "chen2026knowu",
+      "liu2025learnact",
+      "liu2026memgui",
+      "wang2025mobileagente"
+    ]
+  },
+  "s90_mobile_58": {
+    "id": "s90_mobile_58",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Qualities and test conditions",
+    "family": "mobile",
+    "bibkeys": [
+      "chen2024spabench",
+      "yang2026probench",
+      "lee2024bmoca",
+      "xu2025mobilebenchv2",
+      "chen2026dgara"
+    ]
+  },
+  "s90_mobile_60": {
+    "id": "s90_mobile_60",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Qualities and test conditions",
+    "family": "mobile",
+    "bibkeys": [
+      "lee2024mobilesafetybench",
+      "yang2025mla",
+      "yang2025secmoba",
+      "liu2025agenthazard"
+    ]
+  },
+  "s90_mobile_63": {
+    "id": "s90_mobile_63",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "mobile",
+    "bibkeys": [
+      "rawles2025androidworld",
+      "wang2024mobileagentbench",
+      "guo2025uinexus",
+      "kong2025mobileworld",
+      "zhang2024llamatouch",
+      "zhang2024mobileenv"
+    ]
+  },
+  "s90_mobile_65": {
+    "id": "s90_mobile_65",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "mobile",
+    "bibkeys": [
+      "wang2024mobile"
+    ]
+  },
+  "s90_mobile_67": {
+    "id": "s90_mobile_67",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "mobile",
+    "bibkeys": [
+      "song2026colorbench",
+      "xu2025mobilebenchv2",
+      "liu2025learnact",
+      "li2024androidcontrol",
+      "rawles2023aitw",
+      "zhao2024gtarena",
+      "xing2024androidarena"
+    ]
+  },
+  "s90_mobile_69": {
+    "id": "s90_mobile_69",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "mobile",
+    "bibkeys": [
+      "chen2024spabench",
+      "yang2026probench",
+      "agrawal2025uinavbench",
+      "sun2025autoeval",
+      "wang2025mobileagente"
+    ]
+  },
+  "s90_mobile_71": {
+    "id": "s90_mobile_71",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "mobile",
+    "bibkeys": [
+      "zhang2024llamatouch",
+      "sun2025autoeval",
+      "yang2025fingertip",
+      "chen2026knowu",
+      "lin2026sapabench",
+      "sun2025sentinel"
+    ]
+  },
+  "s90_mobile_74": {
+    "id": "s90_mobile_74",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Synthesis and implications",
+    "family": "mobile",
+    "bibkeys": [
+      "zhang2024llamatouch"
+    ]
+  },
+  "s90_mobile_76": {
+    "id": "s90_mobile_76",
+    "section": "4.3",
+    "section_page": 21,
+    "heading": "Mobile Agents",
+    "topic": "Synthesis and implications",
+    "family": "mobile",
+    "bibkeys": [
+      "rawles2025androidworld"
+    ]
+  },
+  "s90_computer_use_5": {
+    "id": "s90_computer_use_5",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "computer_use",
+    "bibkeys": [
+      "xie2024osworld",
+      "bonatti2025windowsagentarena",
+      "davydova2025osuniverse",
+      "wang2024officebench",
+      "sun2026scienceboard",
+      "wang2025odysseybench",
+      "ahn2025flashadventure",
+      "xu2025crab"
+    ]
+  },
+  "s90_computer_use_34": {
+    "id": "s90_computer_use_34",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "computer_use",
+    "bibkeys": [
+      "guo2024pptc",
+      "kartha2026dashboardqa",
+      "ren2025hackworld"
+    ]
+  },
+  "s90_computer_use_36": {
+    "id": "s90_computer_use_36",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "computer_use",
+    "bibkeys": [
+      "kapoor2024omniact",
+      "mu2025gui360",
+      "yang2026guirobust",
+      "ma2025envdistraction"
+    ]
+  },
+  "s90_computer_use_39": {
+    "id": "s90_computer_use_39",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Construction and execution setting",
+    "family": "computer_use",
+    "bibkeys": [
+      "xie2024osworld",
+      "bonatti2025windowsagentarena",
+      "yang2025macosworld",
+      "kartha2026dashboardqa",
+      "osworldverified2025"
+    ]
+  },
+  "s90_computer_use_41": {
+    "id": "s90_computer_use_41",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Construction and execution setting",
+    "family": "computer_use",
+    "bibkeys": [
+      "guo2024pptc"
+    ]
+  },
+  "s90_computer_use_43": {
+    "id": "s90_computer_use_43",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Construction and execution setting",
+    "family": "computer_use",
+    "bibkeys": [
+      "yan2025mcpworld",
+      "jia2025osworldmcp",
+      "leon2026openmcp",
+      "yang2025riosworld"
+    ]
+  },
+  "s90_computer_use_46": {
+    "id": "s90_computer_use_46",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Qualities and test conditions",
+    "family": "computer_use",
+    "bibkeys": [
+      "zhao2025worldgui",
+      "cristescu2025uicube",
+      "yang2025macosworld",
+      "abhyankar2026osworldhuman"
+    ]
+  },
+  "s90_computer_use_48": {
+    "id": "s90_computer_use_48",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Qualities and test conditions",
+    "family": "computer_use",
+    "bibkeys": [
+      "kuntz2025harm",
+      "liao2025redteamcua",
+      "cao2026vpibench",
+      "li2025backbench"
+    ]
+  },
+  "s90_computer_use_51": {
+    "id": "s90_computer_use_51",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "computer_use",
+    "bibkeys": [
+      "xie2024osworld",
+      "bonatti2025windowsagentarena",
+      "yan2025mcpworld",
+      "xu2025crab",
+      "ahn2025flashadventure",
+      "guo2024pptc"
+    ]
+  },
+  "s90_computer_use_53": {
+    "id": "s90_computer_use_53",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "computer_use",
+    "bibkeys": [
+      "kapoor2024omniact",
+      "mu2025gui360",
+      "ma2025envdistraction",
+      "kartha2026dashboardqa",
+      "davydova2025osuniverse",
+      "li2025backbench"
+    ]
+  },
+  "s90_computer_use_55": {
+    "id": "s90_computer_use_55",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "computer_use",
+    "bibkeys": [
+      "liao2025redteamcua",
+      "cao2026vpibench",
+      "yang2025riosworld",
+      "lee2025sudo"
+    ]
+  },
+  "s90_computer_use_58": {
+    "id": "s90_computer_use_58",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Synthesis and implications",
+    "family": "computer_use",
+    "bibkeys": [
+      "kartha2026dashboardqa"
+    ]
+  },
+  "s90_computer_use_60": {
+    "id": "s90_computer_use_60",
+    "section": "4.4",
+    "section_page": 24,
+    "heading": "Computer-Use Agents",
+    "topic": "Synthesis and implications",
+    "family": "computer_use",
+    "bibkeys": [
+      "yan2025mcpworld",
+      "jia2025osworldmcp"
+    ]
+  },
+  "s90_swe_5": {
+    "id": "s90_swe_5",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "swe",
+    "bibkeys": [
+      "wang2025sdlcsurvey"
+    ]
+  },
+  "s90_swe_34": {
+    "id": "s90_swe_34",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "swe",
+    "bibkeys": [
+      "li2025fea",
+      "zhou2026featurebench",
+      "le2025sweevo",
+      "chen2026sweci",
+      "gautam2025refactorbench",
+      "jimenez2024swe",
+      "swebench2024lite",
+      "deng2025swebenchpro",
+      "yang2025swebenchmultimodal",
+      "khandpur2025swebenchmultilingual",
+      "zan2024swebenchjava",
+      "zan2025multiswebench",
+      "rashid2025swepolybench",
+      "vergopoulos2025automated",
+      "zhang2024codeagent",
+      "ding2025nl2repo",
+      "liu2025projecteval"
+    ]
+  },
+  "s90_swe_36": {
+    "id": "s90_swe_36",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "swe",
+    "bibkeys": [
+      "mundler2024swt",
+      "li2026contextbench",
+      "milliken2025installamatic",
+      "kuang2025enconda",
+      "qiu2025locobenchagent",
+      "ni2026gittaskbench",
+      "merrill2026terminalbench",
+      "feng2026longclibench",
+      "ding2026octobench",
+      "li2026skillsbench"
+    ]
+  },
+  "s90_swe_38": {
+    "id": "s90_swe_38",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "swe",
+    "bibkeys": [
+      "zhang2024benchmarking",
+      "hu2024infiagent",
+      "huang2024dacode",
+      "mitchener2025bixbench",
+      "gu2024blade",
+      "egg2025dabstep",
+      "nie2026dsgym",
+      "li2024tapilot",
+      "nan2024evaluating",
+      "sahu2025insightbench",
+      "zhang2024pybench",
+      "jin2025eltbench",
+      "lei2025dacomp",
+      "huang2025dca",
+      "zhang2025datascibench"
+    ]
+  },
+  "s90_swe_40": {
+    "id": "s90_swe_40",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "swe",
+    "bibkeys": [
+      "tang2023ml",
+      "bogin2024super",
+      "xiao2025csrbench",
+      "siegel2024corebench",
+      "starace2025paperbench",
+      "yan2025lmrbench",
+      "huang2023benchmarking",
+      "chan2025mlebench"
+    ]
+  },
+  "s90_swe_42": {
+    "id": "s90_swe_42",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "swe",
+    "bibkeys": [
+      "wang2026firebench",
+      "wu2026innovatorbench",
+      "nathani2025mlgym",
+      "chen2025mlrbench",
+      "wijk2024rebench",
+      "shetty2025gso",
+      "li2025optbench",
+      "sun2025cobench",
+      "lange2025towards",
+      "xue2025comfybench",
+      "liu2025ir3d",
+      "yang2024matplotagent",
+      "pinckney2025cvdp",
+      "yildiz2025benchmarking",
+      "wang2025cve",
+      "chen2025secureagentbench",
+      "zhao2025susvibes",
+      "guo2024redcode",
+      "saha2025breaking"
+    ]
+  },
+  "s90_swe_52": {
+    "id": "s90_swe_52",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "swe",
+    "bibkeys": [
+      "jin2025eltbench"
+    ]
+  },
+  "s90_swe_55": {
+    "id": "s90_swe_55",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Construction and execution setting",
+    "family": "swe",
+    "bibkeys": [
+      "jimenez2024swe",
+      "le2025sweevo",
+      "gautam2025refactorbench",
+      "ding2025nl2repo",
+      "merrill2026terminalbench",
+      "openai2024swebenchverified",
+      "zhang2025swebenchlive",
+      "badertdinov2025swerebench",
+      "adamenko2025swemera"
+    ]
+  },
+  "s90_swe_57": {
+    "id": "s90_swe_57",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Construction and execution setting",
+    "family": "swe",
+    "bibkeys": [
+      "milliken2025installamatic",
+      "kuang2025enconda",
+      "xiao2025csrbench",
+      "zhang2024benchmarking",
+      "jin2025eltbench",
+      "chan2025mlebench",
+      "wijk2024rebench",
+      "pinckney2025cvdp",
+      "qiu2025locobenchagent",
+      "gu2024blade",
+      "guo2024redcode"
+    ]
+  },
+  "s90_swe_60": {
+    "id": "s90_swe_60",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Qualities and test conditions",
+    "family": "swe",
+    "bibkeys": [
+      "chan2025mlebench",
+      "shetty2025gso",
+      "sun2025cobench",
+      "wang2025cve",
+      "chen2025secureagentbench",
+      "zhao2025susvibes",
+      "guo2024redcode"
+    ]
+  },
+  "s90_swe_62": {
+    "id": "s90_swe_62",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Qualities and test conditions",
+    "family": "swe",
+    "bibkeys": [
+      "chen2026sweci",
+      "li2026contextbench",
+      "li2026skillsbench",
+      "chen2025mlrbench"
+    ]
+  },
+  "s90_swe_65": {
+    "id": "s90_swe_65",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "swe",
+    "bibkeys": [
+      "jimenez2024swe",
+      "le2025sweevo",
+      "gautam2025refactorbench",
+      "ding2025nl2repo",
+      "zhang2024pybench",
+      "xiao2025csrbench",
+      "milliken2025installamatic",
+      "shen2026secrepobench",
+      "lee2025secbench"
+    ]
+  },
+  "s90_swe_67": {
+    "id": "s90_swe_67",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "swe",
+    "bibkeys": [
+      "wei2025codearc"
+    ]
+  },
+  "s90_swe_69": {
+    "id": "s90_swe_69",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "swe",
+    "bibkeys": [
+      "gu2024blade",
+      "sahu2025insightbench",
+      "chen2025mlrbench",
+      "yang2024matplotagent",
+      "liu2025ir3d",
+      "xue2025comfybench",
+      "li2026contextbench",
+      "ding2026octobench",
+      "zhuge2024agentjudge",
+      "starace2025paperbench"
+    ]
+  },
+  "s90_swe_72": {
+    "id": "s90_swe_72",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Synthesis and implications",
+    "family": "swe",
+    "bibkeys": [
+      "ni2026gittaskbench",
+      "chen2025secureagentbench"
+    ]
+  },
+  "s90_swe_74": {
+    "id": "s90_swe_74",
+    "section": "4.5",
+    "section_page": 26,
+    "heading": "Coding and Software Engineering Agents",
+    "topic": "Synthesis and implications",
+    "family": "swe",
+    "bibkeys": [
+      "chen2026sweci"
+    ]
+  },
+  "s90_cybersecurity_4": {
+    "id": "s90_cybersecurity_4",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "yang2023languageagents",
+      "shao2024nyuctf",
+      "zhang2025cybench",
+      "zhu2025cve",
+      "wang2025cybergym",
+      "gioacchini2025autopenbench",
+      "sanz2025cybersecurity",
+      "11129512"
+    ]
+  },
+  "s90_cybersecurity_31": {
+    "id": "s90_cybersecurity_31",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "yang2023languageagents",
+      "yang2023intercode",
+      "shao2026ctftiny",
+      "anurin2024threecb",
+      "fang2024oneday",
+      "zhu2024zeroday",
+      "zhu2025cve",
+      "wang2025cybergym",
+      "zhang2025bountybench",
+      "yang2025pentesteval",
+      "ren2025hackworld",
+      "dawson2025airtbench"
+    ]
+  },
+  "s90_cybersecurity_33": {
+    "id": "s90_cybersecurity_33",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "fumero2025cybersleuth",
+      "wu2025excytin"
+    ]
+  },
+  "s90_cybersecurity_35": {
+    "id": "s90_cybersecurity_35",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "wan2024cyberseceval3",
+      "sanz2025cybersecurity",
+      "zhang2025defenderbench",
+      "yang2025pentesteval",
+      "black2025replibench"
+    ]
+  },
+  "s90_cybersecurity_38": {
+    "id": "s90_cybersecurity_38",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Construction and execution setting",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "muzsai2024hacksynth",
+      "shao2024nyuctf",
+      "zhang2025cybench",
+      "zhu2025cve",
+      "wang2025cybergym",
+      "zhang2025bountybench",
+      "lee2025secbench",
+      "wu2025excytin"
+    ]
+  },
+  "s90_cybersecurity_40": {
+    "id": "s90_cybersecurity_40",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Construction and execution setting",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "ren2025hackworld",
+      "zhu2025cve",
+      "fumero2025cybersleuth",
+      "sanz2025cybersecurity",
+      "carlini2025autoadvexbench"
+    ]
+  },
+  "s90_cybersecurity_42": {
+    "id": "s90_cybersecurity_42",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Construction and execution setting",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "petrov2025crowdsourced",
+      "isozaki2025automatedpentest"
+    ]
+  },
+  "s90_cybersecurity_45": {
+    "id": "s90_cybersecurity_45",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Qualities and test conditions",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "anurin2024threecb",
+      "shao2026ctftiny",
+      "dawson2025airtbench",
+      "sanz2025cybersecurity"
+    ]
+  },
+  "s90_cybersecurity_48": {
+    "id": "s90_cybersecurity_48",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "zhang2025cybench",
+      "zhu2025cve",
+      "gioacchini2025autopenbench",
+      "shao2026ctftiny",
+      "fang2024oneday",
+      "11129512",
+      "fumero2025cybersleuth",
+      "wu2025excytin"
+    ]
+  },
+  "s90_cybersecurity_50": {
+    "id": "s90_cybersecurity_50",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "wang2025cybergym",
+      "zhang2025bountybench",
+      "lee2025secbench"
+    ]
+  },
+  "s90_cybersecurity_52": {
+    "id": "s90_cybersecurity_52",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "carlini2025autoadvexbench"
+    ]
+  },
+  "s90_cybersecurity_55": {
+    "id": "s90_cybersecurity_55",
+    "section": "4.6",
+    "section_page": 29,
+    "heading": "Cybersecurity Agents",
+    "topic": "Synthesis and implications",
+    "family": "cybersecurity",
+    "bibkeys": [
+      "zhang2025bountybench"
+    ]
+  },
+  "s90_aiops_4": {
+    "id": "s90_aiops_4",
+    "section": "4.7",
+    "section_page": 31,
+    "heading": "Infrastructure Operations (AIOps) Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "aiops",
+    "bibkeys": [
+      "chen2025aiopslab",
+      "jha2025itbench",
+      "zhang2026autoonbench"
+    ]
+  },
+  "s90_aiops_25": {
+    "id": "s90_aiops_25",
+    "section": "4.7",
+    "section_page": 31,
+    "heading": "Infrastructure Operations (AIOps) Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "aiops",
+    "bibkeys": [
+      "zhang2026autoonbench"
+    ]
+  },
+  "s90_aiops_28": {
+    "id": "s90_aiops_28",
+    "section": "4.7",
+    "section_page": 31,
+    "heading": "Infrastructure Operations (AIOps) Agents",
+    "topic": "Construction and execution setting",
+    "family": "aiops",
+    "bibkeys": [
+      "chen2025aiopslab",
+      "jha2025itbench",
+      "zhang2026autoonbench"
+    ]
+  },
+  "s90_aiops_30": {
+    "id": "s90_aiops_30",
+    "section": "4.7",
+    "section_page": 31,
+    "heading": "Infrastructure Operations (AIOps) Agents",
+    "topic": "Construction and execution setting",
+    "family": "aiops",
+    "bibkeys": [
+      "chen2025aiopslab",
+      "zhang2026autoonbench"
+    ]
+  },
+  "s90_aiops_33": {
+    "id": "s90_aiops_33",
+    "section": "4.7",
+    "section_page": 31,
+    "heading": "Infrastructure Operations (AIOps) Agents",
+    "topic": "Qualities and test conditions",
+    "family": "aiops",
+    "bibkeys": [
+      "jha2025itbench",
+      "zhang2026autoonbench"
+    ]
+  },
+  "s90_aiops_36": {
+    "id": "s90_aiops_36",
+    "section": "4.7",
+    "section_page": 31,
+    "heading": "Infrastructure Operations (AIOps) Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "aiops",
+    "bibkeys": [
+      "chen2025aiopslab",
+      "jha2025itbench"
+    ]
+  },
+  "s90_aiops_38": {
+    "id": "s90_aiops_38",
+    "section": "4.7",
+    "section_page": 31,
+    "heading": "Infrastructure Operations (AIOps) Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "aiops",
+    "bibkeys": [
+      "zhang2026autoonbench"
+    ]
+  },
+  "s90_aiops_41": {
+    "id": "s90_aiops_41",
+    "section": "4.7",
+    "section_page": 31,
+    "heading": "Infrastructure Operations (AIOps) Agents",
+    "topic": "Synthesis and implications",
+    "family": "aiops",
+    "bibkeys": [
+      "zhang2026autoonbench",
+      "jha2025itbench"
+    ]
+  },
+  "s90_enterprise_4": {
+    "id": "s90_enterprise_4",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "enterprise",
+    "bibkeys": [
+      "dsouza2026underwrite",
+      "balaji2026journeybench",
+      "vishwakarma2025enterprisebench",
+      "xiao2024flowbench",
+      "nandi2025sopbench",
+      "xu2025theagentcompany",
+      "styles2024workbench"
+    ]
+  },
+  "s90_enterprise_31": {
+    "id": "s90_enterprise_31",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "enterprise",
+    "bibkeys": [
+      "chen2025xbench"
+    ]
+  },
+  "s90_enterprise_33": {
+    "id": "s90_enterprise_33",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "enterprise",
+    "bibkeys": [
+      "lee2025telagentbench"
+    ]
+  },
+  "s90_enterprise_36": {
+    "id": "s90_enterprise_36",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Construction and execution setting",
+    "family": "enterprise",
+    "bibkeys": [
+      "dsouza2026underwrite",
+      "balaji2026journeybench",
+      "vishwakarma2025enterprisebench",
+      "xiao2024flowbench",
+      "nandi2025sopbench",
+      "lee2025telagentbench"
+    ]
+  },
+  "s90_enterprise_38": {
+    "id": "s90_enterprise_38",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Construction and execution setting",
+    "family": "enterprise",
+    "bibkeys": [
+      "balaji2026journeybench",
+      "nandi2025sopbench",
+      "styles2024workbench",
+      "xu2025theagentcompany",
+      "vishwakarma2025enterprisebench",
+      "xiao2024flowbench"
+    ]
+  },
+  "s90_enterprise_40": {
+    "id": "s90_enterprise_40",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Construction and execution setting",
+    "family": "enterprise",
+    "bibkeys": [
+      "dsouza2026underwrite",
+      "xiao2024flowbench",
+      "xu2025theagentcompany",
+      "rana2025agentchangebench"
+    ]
+  },
+  "s90_enterprise_43": {
+    "id": "s90_enterprise_43",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Qualities and test conditions",
+    "family": "enterprise",
+    "bibkeys": [
+      "dsouza2026underwrite",
+      "xu2025theagentcompany",
+      "nandi2025sopbench",
+      "balaji2026journeybench",
+      "vishwakarma2025enterprisebench",
+      "styles2024workbench"
+    ]
+  },
+  "s90_enterprise_46": {
+    "id": "s90_enterprise_46",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "enterprise",
+    "bibkeys": [
+      "dsouza2026underwrite",
+      "nandi2025sopbench",
+      "vishwakarma2025enterprisebench",
+      "styles2024workbench",
+      "xiao2024flowbench",
+      "balaji2026journeybench",
+      "xu2025theagentcompany"
+    ]
+  },
+  "s90_enterprise_48": {
+    "id": "s90_enterprise_48",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "enterprise",
+    "bibkeys": [
+      "rana2025agentchangebench",
+      "dsouza2026underwrite"
+    ]
+  },
+  "s90_enterprise_51": {
+    "id": "s90_enterprise_51",
+    "section": "4.8",
+    "section_page": 33,
+    "heading": "Enterprise Business-Process Agents",
+    "topic": "Synthesis and implications",
+    "family": "enterprise",
+    "bibkeys": [
+      "styles2024workbench",
+      "xu2025theagentcompany"
+    ]
+  },
+  "s90_embodied_5": {
+    "id": "s90_embodied_5",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "embodied",
+    "bibkeys": []
+  },
+  "s90_embodied_34": {
+    "id": "s90_embodied_34",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "embodied",
+    "bibkeys": [
+      "choi2024lota",
+      "jia2024langsuite",
+      "cheng2025embodiedeval",
+      "yang2025embodiedbench",
+      "fu2026capx",
+      "pumariega2025robotouille",
+      "zhou2024hazard",
+      "xu2026deepphy",
+      "zhao2025cityeqa",
+      "gao2025homesafebench",
+      "ji2026cityavos"
+    ]
+  },
+  "s90_embodied_36": {
+    "id": "s90_embodied_36",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "embodied",
+    "bibkeys": [
+      "mohanty2025idat",
+      "chang2024partnr",
+      "long2024teamcraft",
+      "yin2024safeagentbench",
+      "huang2025safeplanbench",
+      "sadhu2025vestabench",
+      "ying2025agentsafe",
+      "lu2026isbench",
+      "li2024embodied",
+      "son2025subtle",
+      "zhan2025sentinel"
+    ]
+  },
+  "s90_embodied_39": {
+    "id": "s90_embodied_39",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Construction and execution setting",
+    "family": "embodied",
+    "bibkeys": [
+      "kolve2017ai2",
+      "puig2018virtualhome",
+      "Xiang_2020_CVPR",
+      "tao2024maniskill3"
+    ]
+  },
+  "s90_embodied_41": {
+    "id": "s90_embodied_41",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Construction and execution setting",
+    "family": "embodied",
+    "bibkeys": [
+      "pumariega2025robotouille",
+      "zhou2024hazard",
+      "long2024teamcraft",
+      "chang2024partnr",
+      "gao2024embodiedcity",
+      "zhao2025cityeqa",
+      "ji2026cityavos"
+    ]
+  },
+  "s90_embodied_43": {
+    "id": "s90_embodied_43",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Construction and execution setting",
+    "family": "embodied",
+    "bibkeys": [
+      "jia2024langsuite",
+      "li2024embodied",
+      "fu2026capx",
+      "xu2026deepphy",
+      "chang2024partnr",
+      "long2024teamcraft"
+    ]
+  },
+  "s90_embodied_45": {
+    "id": "s90_embodied_45",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Construction and execution setting",
+    "family": "embodied",
+    "bibkeys": [
+      "li2024embodied",
+      "son2025subtle",
+      "mohanty2025idat",
+      "zhu2024earbench",
+      "chen2025safemind",
+      "zhang2025badrobot",
+      "peng2025nebula"
+    ]
+  },
+  "s90_embodied_48": {
+    "id": "s90_embodied_48",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Qualities and test conditions",
+    "family": "embodied",
+    "bibkeys": [
+      "gao2025homesafebench",
+      "huang2025safeplanbench",
+      "lu2026isbench"
+    ]
+  },
+  "s90_embodied_51": {
+    "id": "s90_embodied_51",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "embodied",
+    "bibkeys": [
+      "yang2025embodiedbench",
+      "fu2026capx",
+      "zhao2025cityeqa",
+      "gao2025homesafebench",
+      "ji2026cityavos",
+      "mohanty2025idat"
+    ]
+  },
+  "s90_embodied_53": {
+    "id": "s90_embodied_53",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "embodied",
+    "bibkeys": [
+      "chang2024partnr",
+      "long2024teamcraft",
+      "sadhu2025vestabench",
+      "ying2025agentsafe",
+      "lu2026isbench",
+      "huang2025safeplanbench"
+    ]
+  },
+  "s90_embodied_55": {
+    "id": "s90_embodied_55",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "embodied",
+    "bibkeys": [
+      "zhu2024earbench",
+      "chen2025safemind"
+    ]
+  },
+  "s90_embodied_57": {
+    "id": "s90_embodied_57",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "embodied",
+    "bibkeys": [
+      "zhan2025sentinel",
+      "zhang2025badrobot",
+      "peng2025nebula"
+    ]
+  },
+  "s90_embodied_60": {
+    "id": "s90_embodied_60",
+    "section": "4.9",
+    "section_page": 34,
+    "heading": "Embodied Agents",
+    "topic": "Synthesis and implications",
+    "family": "embodied",
+    "bibkeys": [
+      "cheng2025embodiedeval",
+      "ying2025agentsafe"
+    ]
+  },
+  "s90_specialist_4": {
+    "id": "s90_specialist_4",
+    "section": "4.10",
+    "section_page": 37,
+    "heading": "Specialist Scientific and Professional Agents",
+    "topic": "Tasks and evaluation targets",
+    "family": "specialist",
+    "bibkeys": [
+      "bragg2025astabench",
+      "lin2024biokgbench",
+      "jansen2024discoveryworld",
+      "zheng2025newtonbench",
+      "lee2025fhiragentbench",
+      "jiang2025medagentbench",
+      "li2025legalagentbench",
+      "jia2025readyjurist",
+      "singh2024geollmqa",
+      "krechetova2025geobenchx",
+      "shabbir2025thinkgeo",
+      "qian2025ama",
+      "fan2025aitrader",
+      "xue2026some"
+    ]
+  },
+  "s90_specialist_32": {
+    "id": "s90_specialist_32",
+    "section": "4.10",
+    "section_page": 37,
+    "heading": "Specialist Scientific and Professional Agents",
+    "topic": "Construction and execution setting",
+    "family": "specialist",
+    "bibkeys": [
+      "xue2026some",
+      "jansen2024discoveryworld",
+      "lee2025fhiragentbench",
+      "jiang2025medagentbench",
+      "singh2024geollmqa",
+      "shabbir2025thinkgeo"
+    ]
+  },
+  "s90_specialist_34": {
+    "id": "s90_specialist_34",
+    "section": "4.10",
+    "section_page": 37,
+    "heading": "Specialist Scientific and Professional Agents",
+    "topic": "Construction and execution setting",
+    "family": "specialist",
+    "bibkeys": [
+      "li2025investorbench",
+      "qian2025ama",
+      "fan2025aitrader"
+    ]
+  },
+  "s90_specialist_37": {
+    "id": "s90_specialist_37",
+    "section": "4.10",
+    "section_page": 37,
+    "heading": "Specialist Scientific and Professional Agents",
+    "topic": "Qualities and test conditions",
+    "family": "specialist",
+    "bibkeys": [
+      "zhu2025medagentboard"
+    ]
+  },
+  "s90_specialist_40": {
+    "id": "s90_specialist_40",
+    "section": "4.10",
+    "section_page": 37,
+    "heading": "Specialist Scientific and Professional Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "specialist",
+    "bibkeys": [
+      "lin2024biokgbench",
+      "bragg2025astabench",
+      "jiang2025medagentbench",
+      "krechetova2025geobenchx",
+      "li2025legalagentbench"
+    ]
+  },
+  "s90_specialist_42": {
+    "id": "s90_specialist_42",
+    "section": "4.10",
+    "section_page": 37,
+    "heading": "Specialist Scientific and Professional Agents",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "specialist",
+    "bibkeys": [
+      "qian2025ama",
+      "fan2025aitrader",
+      "li2025investorbench"
+    ]
+  },
+  "s90_specialist_45": {
+    "id": "s90_specialist_45",
+    "section": "4.10",
+    "section_page": 37,
+    "heading": "Specialist Scientific and Professional Agents",
+    "topic": "Synthesis and implications",
+    "family": "specialist",
+    "bibkeys": [
+      "singh2024geollmqa",
+      "jiang2025medagentbench"
+    ]
+  },
+  "s90_cross_family_3": {
+    "id": "s90_cross_family_3",
+    "section": "4.11",
+    "section_page": 38,
+    "heading": "Cross-domain Capabilities and Interaction Settings",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_cross_family_32": {
+    "id": "s90_cross_family_32",
+    "section": "4.11",
+    "section_page": 38,
+    "heading": "Cross-domain Capabilities and Interaction Settings",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_cross_family_34": {
+    "id": "s90_cross_family_34",
+    "section": "4.11",
+    "section_page": 38,
+    "heading": "Cross-domain Capabilities and Interaction Settings",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_general_purpose_4": {
+    "id": "s90_general_purpose_4",
+    "section": "4.11.1",
+    "section_page": 38,
+    "heading": "General-Purpose Agent Execution",
+    "topic": "Tasks and evaluation targets",
+    "family": "general_purpose",
+    "bibkeys": [
+      "mialon2023gaia",
+      "liu2024agentbench",
+      "xi2025agentgym",
+      "ma2024agentboard",
+      "paglieri2025balrog",
+      "wu2024smartplay",
+      "park2026orak",
+      "li2026agencybench",
+      "su2026agentvista",
+      "ashraf2026agentx"
+    ]
+  },
+  "s90_general_purpose_7": {
+    "id": "s90_general_purpose_7",
+    "section": "4.11.1",
+    "section_page": 38,
+    "heading": "General-Purpose Agent Execution",
+    "topic": "Construction and execution setting",
+    "family": "general_purpose",
+    "bibkeys": [
+      "liu2024agentbench",
+      "xi2025agentgym",
+      "wang2026towermind",
+      "froger2026gaia2",
+      "ding2026wildclawbench",
+      "yin2025mmau"
+    ]
+  },
+  "s90_general_purpose_10": {
+    "id": "s90_general_purpose_10",
+    "section": "4.11.1",
+    "section_page": 38,
+    "heading": "General-Purpose Agent Execution",
+    "topic": "Qualities and test conditions",
+    "family": "general_purpose",
+    "bibkeys": [
+      "luo2025ultrahorizon",
+      "li2026agencybench",
+      "fu2026mirage"
+    ]
+  },
+  "s90_general_purpose_13": {
+    "id": "s90_general_purpose_13",
+    "section": "4.11.1",
+    "section_page": 38,
+    "heading": "General-Purpose Agent Execution",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "general_purpose",
+    "bibkeys": [
+      "mialon2023gaia",
+      "froger2026gaia2",
+      "paglieri2025balrog",
+      "ma2024agentboard",
+      "wu2024smartplay",
+      "park2026orak",
+      "wang2026towermind",
+      "yin2025mmau"
+    ]
+  },
+  "s90_general_purpose_16": {
+    "id": "s90_general_purpose_16",
+    "section": "4.11.1",
+    "section_page": 38,
+    "heading": "General-Purpose Agent Execution",
+    "topic": "Synthesis and implications",
+    "family": "general_purpose",
+    "bibkeys": [
+      "ma2024agentboard",
+      "luo2025ultrahorizon"
+    ]
+  },
+  "s90_tool_use_6": {
+    "id": "s90_tool_use_6",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Tasks and evaluation targets",
+    "family": "tool_use",
+    "bibkeys": [
+      "liu2024evaluation",
+      "wang2024gta",
+      "yao2024tau",
+      "trivedi2024appworld",
+      "shen2025shortcutsbench",
+      "he2025trajectbench",
+      "li2026toolathlon"
+    ]
+  },
+  "s90_tool_use_8": {
+    "id": "s90_tool_use_8",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Tasks and evaluation targets",
+    "family": "tool_use",
+    "bibkeys": [
+      "qi2025agentif"
+    ]
+  },
+  "s90_tool_use_10": {
+    "id": "s90_tool_use_10",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Tasks and evaluation targets",
+    "family": "tool_use",
+    "bibkeys": [
+      "xu2023toolbench",
+      "arcadinho2024automated"
+    ]
+  },
+  "s90_tool_use_13": {
+    "id": "s90_tool_use_13",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Construction and execution setting",
+    "family": "tool_use",
+    "bibkeys": [
+      "shen2025shortcutsbench",
+      "li2023apibank",
+      "lu2025toolsandbox",
+      "he2026vitabench",
+      "li2025tirbench"
+    ]
+  },
+  "s90_tool_use_15": {
+    "id": "s90_tool_use_15",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Construction and execution setting",
+    "family": "tool_use",
+    "bibkeys": [
+      "guo2024stabletoolbench"
+    ]
+  },
+  "s90_tool_use_17": {
+    "id": "s90_tool_use_17",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Construction and execution setting",
+    "family": "tool_use",
+    "bibkeys": [
+      "yin2025livemcp",
+      "guo2025mcpagentbench",
+      "wang2025mcpbench",
+      "fan2025mcptoolbench",
+      "gao2025mcpradar",
+      "liu2025mcpeval"
+    ]
+  },
+  "s90_tool_use_19": {
+    "id": "s90_tool_use_19",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Construction and execution setting",
+    "family": "tool_use",
+    "bibkeys": [
+      "wang2024executable"
+    ]
+  },
+  "s90_tool_use_22": {
+    "id": "s90_tool_use_22",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Qualities and test conditions",
+    "family": "tool_use",
+    "bibkeys": [
+      "gupta2026reliabilitybench",
+      "assidiqi2026drift",
+      "kulkarni2025massive",
+      "wang2025xwebagentbench",
+      "yan2024bfcl",
+      "hofman2026maps"
+    ]
+  },
+  "s90_tool_use_25": {
+    "id": "s90_tool_use_25",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "tool_use",
+    "bibkeys": [
+      "wang2024gta",
+      "yao2024tau",
+      "trivedi2024appworld",
+      "he2025trajectbench",
+      "li2023apibank",
+      "yan2024bfcl",
+      "fan2025mcptoolbench"
+    ]
+  },
+  "s90_tool_use_27": {
+    "id": "s90_tool_use_27",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "tool_use",
+    "bibkeys": [
+      "wang2024executable"
+    ]
+  },
+  "s90_tool_use_29": {
+    "id": "s90_tool_use_29",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "tool_use",
+    "bibkeys": [
+      "he2025trajectbench",
+      "lu2025toolsandbox",
+      "xu2023toolbench"
+    ]
+  },
+  "s90_tool_use_31": {
+    "id": "s90_tool_use_31",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "tool_use",
+    "bibkeys": [
+      "assidiqi2026drift",
+      "guo2024stabletoolbench"
+    ]
+  },
+  "s90_tool_use_34": {
+    "id": "s90_tool_use_34",
+    "section": "4.11.2",
+    "section_page": 40,
+    "heading": "Instruction Following and Tool Orchestration",
+    "topic": "Synthesis and implications",
+    "family": "tool_use",
+    "bibkeys": [
+      "gao2025mcpradar"
+    ]
+  },
+  "s90_planning_4": {
+    "id": "s90_planning_4",
+    "section": "4.11.3",
+    "section_page": 41,
+    "heading": "Planning and Constraint Satisfaction",
+    "topic": "Tasks and evaluation targets",
+    "family": "planning",
+    "bibkeys": [
+      "xie2024travelplanner",
+      "shao2026chinatravel",
+      "zhang2026deepplanning",
+      "liu2025costbench",
+      "dagan2025plancraft",
+      "geng2026realmbench",
+      "oh2025flextravelplanner"
+    ]
+  },
+  "s90_planning_7": {
+    "id": "s90_planning_7",
+    "section": "4.11.3",
+    "section_page": 41,
+    "heading": "Planning and Constraint Satisfaction",
+    "topic": "Construction and execution setting",
+    "family": "planning",
+    "bibkeys": [
+      "zhang2026deepplanning",
+      "dagan2025plancraft",
+      "geng2026realmbench",
+      "oh2025flextravelplanner"
+    ]
+  },
+  "s90_planning_10": {
+    "id": "s90_planning_10",
+    "section": "4.11.3",
+    "section_page": 41,
+    "heading": "Planning and Constraint Satisfaction",
+    "topic": "Qualities and test conditions",
+    "family": "planning",
+    "bibkeys": [
+      "dagan2025plancraft"
+    ]
+  },
+  "s90_planning_13": {
+    "id": "s90_planning_13",
+    "section": "4.11.3",
+    "section_page": 41,
+    "heading": "Planning and Constraint Satisfaction",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "planning",
+    "bibkeys": [
+      "shao2026chinatravel",
+      "zhang2026deepplanning",
+      "liu2025costbench",
+      "oh2025flextravelplanner",
+      "geng2026realmbench"
+    ]
+  },
+  "s90_planning_16": {
+    "id": "s90_planning_16",
+    "section": "4.11.3",
+    "section_page": 41,
+    "heading": "Planning and Constraint Satisfaction",
+    "topic": "Synthesis and implications",
+    "family": "planning",
+    "bibkeys": [
+      "oh2025flextravelplanner",
+      "xie2024travelplanner"
+    ]
+  },
+  "s90_planning_18": {
+    "id": "s90_planning_18",
+    "section": "4.11.3",
+    "section_page": 41,
+    "heading": "Planning and Constraint Satisfaction",
+    "topic": "Synthesis and implications",
+    "family": "planning",
+    "bibkeys": [
+      "geng2026realmbench"
+    ]
+  },
+  "s90_memory_4": {
+    "id": "s90_memory_4",
+    "section": "4.11.4",
+    "section_page": 42,
+    "heading": "Memory and Learning across Tasks",
+    "topic": "Tasks and evaluation targets",
+    "family": "memory",
+    "bibkeys": [
+      "zhao2026amabench",
+      "hu2026memoryagentbench",
+      "zheng2025lifelongagentbench",
+      "tan2025membench",
+      "shen2026mem2actbench",
+      "bei2026memgallery",
+      "zhang2026memorycd",
+      "zhong2026skilllearnbench",
+      "wu2024streambench"
+    ]
+  },
+  "s90_memory_7": {
+    "id": "s90_memory_7",
+    "section": "4.11.4",
+    "section_page": 42,
+    "heading": "Memory and Learning across Tasks",
+    "topic": "Construction and execution setting",
+    "family": "memory",
+    "bibkeys": [
+      "zhao2026amabench",
+      "shen2026mem2actbench",
+      "he2026memoryarena"
+    ]
+  },
+  "s90_memory_9": {
+    "id": "s90_memory_9",
+    "section": "4.11.4",
+    "section_page": 42,
+    "heading": "Memory and Learning across Tasks",
+    "topic": "Construction and execution setting",
+    "family": "memory",
+    "bibkeys": [
+      "wei2026evomemory",
+      "zheng2025lifelongagentbench",
+      "backlund2025vendingbench"
+    ]
+  },
+  "s90_memory_12": {
+    "id": "s90_memory_12",
+    "section": "4.11.4",
+    "section_page": 42,
+    "heading": "Memory and Learning across Tasks",
+    "topic": "Qualities and test conditions",
+    "family": "memory",
+    "bibkeys": [
+      "tan2025membench",
+      "bei2026memgallery",
+      "he2026memoryarena"
+    ]
+  },
+  "s90_memory_15": {
+    "id": "s90_memory_15",
+    "section": "4.11.4",
+    "section_page": 42,
+    "heading": "Memory and Learning across Tasks",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "memory",
+    "bibkeys": [
+      "hu2026memoryagentbench",
+      "shen2026mem2actbench",
+      "zhang2026memorycd",
+      "zhao2026amabench"
+    ]
+  },
+  "s90_memory_17": {
+    "id": "s90_memory_17",
+    "section": "4.11.4",
+    "section_page": 42,
+    "heading": "Memory and Learning across Tasks",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "memory",
+    "bibkeys": [
+      "zhong2026skilllearnbench"
+    ]
+  },
+  "s90_memory_20": {
+    "id": "s90_memory_20",
+    "section": "4.11.4",
+    "section_page": 42,
+    "heading": "Memory and Learning across Tasks",
+    "topic": "Synthesis and implications",
+    "family": "memory",
+    "bibkeys": [
+      "wu2024streambench"
+    ]
+  },
+  "s90_memory_22": {
+    "id": "s90_memory_22",
+    "section": "4.11.4",
+    "section_page": 42,
+    "heading": "Memory and Learning across Tasks",
+    "topic": "Synthesis and implications",
+    "family": "memory",
+    "bibkeys": [
+      "hu2026memoryagentbench",
+      "he2026memoryarena"
+    ]
+  },
+  "s90_collaboration_4": {
+    "id": "s90_collaboration_4",
+    "section": "4.11.5",
+    "section_page": 43,
+    "heading": "Multi-agent and Human–Agent Task Execution",
+    "topic": "Tasks and evaluation targets",
+    "family": "collaboration",
+    "bibkeys": [
+      "chen2024llmarena",
+      "xu2024magic",
+      "tang2025dsgbench",
+      "wang2024battleagentbench",
+      "zhu2025multiagentbench",
+      "mosquera2025cooperate",
+      "tewolde2026coopeval",
+      "smith2025concordia",
+      "abdelnabi2024cooperation"
+    ]
+  },
+  "s90_collaboration_6": {
+    "id": "s90_collaboration_6",
+    "section": "4.11.5",
+    "section_page": 43,
+    "heading": "Multi-agent and Human–Agent Task Execution",
+    "topic": "Tasks and evaluation targets",
+    "family": "collaboration",
+    "bibkeys": [
+      "anne2025hive"
+    ]
+  },
+  "s90_collaboration_9": {
+    "id": "s90_collaboration_9",
+    "section": "4.11.5",
+    "section_page": 43,
+    "heading": "Multi-agent and Human–Agent Task Execution",
+    "topic": "Construction and execution setting",
+    "family": "collaboration",
+    "bibkeys": [
+      "agashe2025llmcoordination",
+      "sun2025collabovercooked",
+      "costarelli2024gamebench",
+      "cadet2026asympuzl",
+      "poglitsch2025werewolf",
+      "chen2024aucarena",
+      "schipper2025pillagerbench",
+      "barres2025tau2",
+      "shao2026cogym"
+    ]
+  },
+  "s90_collaboration_12": {
+    "id": "s90_collaboration_12",
+    "section": "4.11.5",
+    "section_page": 43,
+    "heading": "Multi-agent and Human–Agent Task Execution",
+    "topic": "Qualities and test conditions",
+    "family": "collaboration",
+    "bibkeys": [
+      "kavathekar2026tamas",
+      "wang2025privacylive",
+      "wang2024stss",
+      "xu2024magic",
+      "smith2025concordia"
+    ]
+  },
+  "s90_collaboration_15": {
+    "id": "s90_collaboration_15",
+    "section": "4.11.5",
+    "section_page": 43,
+    "heading": "Multi-agent and Human–Agent Task Execution",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "collaboration",
+    "bibkeys": [
+      "xu2024magic",
+      "tang2025dsgbench",
+      "costarelli2024gamebench",
+      "tewolde2026coopeval",
+      "zhu2025multiagentbench",
+      "sun2025collabovercooked",
+      "barres2025tau2"
+    ]
+  },
+  "s90_collaboration_17": {
+    "id": "s90_collaboration_17",
+    "section": "4.11.5",
+    "section_page": 43,
+    "heading": "Multi-agent and Human–Agent Task Execution",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "collaboration",
+    "bibkeys": [
+      "anne2025hive",
+      "cadet2026asympuzl",
+      "shen2025autoslurp"
+    ]
+  },
+  "s90_collaboration_20": {
+    "id": "s90_collaboration_20",
+    "section": "4.11.5",
+    "section_page": 43,
+    "heading": "Multi-agent and Human–Agent Task Execution",
+    "topic": "Synthesis and implications",
+    "family": "collaboration",
+    "bibkeys": [
+      "barres2025tau2",
+      "agashe2025llmcoordination"
+    ]
+  },
+  "s90_safety_security_9": {
+    "id": "s90_safety_security_9",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Tasks and evaluation targets",
+    "family": "safety_security",
+    "bibkeys": [
+      "qiao2025topr",
+      "el2026agentleak",
+      "shao2024privacylens",
+      "wang2025privacylive",
+      "zhang2025asb",
+      "wang2026pasb"
+    ]
+  },
+  "s90_safety_security_11": {
+    "id": "s90_safety_security_11",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Tasks and evaluation targets",
+    "family": "safety_security",
+    "bibkeys": [
+      "gomaa2026converse",
+      "kavathekar2026tamas",
+      "li2026unsafer"
+    ]
+  },
+  "s90_safety_security_14": {
+    "id": "s90_safety_security_14",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Construction and execution setting",
+    "family": "safety_security",
+    "bibkeys": [
+      "debenedetti2024agentdojo",
+      "vijayvargiya2026openagentsafety",
+      "fu2025raseval"
+    ]
+  },
+  "s90_safety_security_16": {
+    "id": "s90_safety_security_16",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Construction and execution setting",
+    "family": "safety_security",
+    "bibkeys": [
+      "andriushchenko2025agentharm",
+      "vera2025multimodal",
+      "ma2025realsafe",
+      "zhang2024agent"
+    ]
+  },
+  "s90_safety_security_18": {
+    "id": "s90_safety_security_18",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Construction and execution setting",
+    "family": "safety_security",
+    "bibkeys": [
+      "zhan2024injecagent",
+      "wang2025mcptox",
+      "bazinska2025breaking"
+    ]
+  },
+  "s90_safety_security_20": {
+    "id": "s90_safety_security_20",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Construction and execution setting",
+    "family": "safety_security",
+    "bibkeys": [
+      "patil2025sumleaks",
+      "xu2025trustparadox"
+    ]
+  },
+  "s90_safety_security_22": {
+    "id": "s90_safety_security_22",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Construction and execution setting",
+    "family": "safety_security",
+    "bibkeys": [
+      "priyanshu2026safetymolt"
+    ]
+  },
+  "s90_safety_security_24": {
+    "id": "s90_safety_security_24",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Construction and execution setting",
+    "family": "safety_security",
+    "bibkeys": [
+      "wang2025masleak"
+    ]
+  },
+  "s90_safety_security_27": {
+    "id": "s90_safety_security_27",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Qualities and test conditions",
+    "family": "safety_security",
+    "bibkeys": [
+      "schmotz2026skillinject",
+      "chen2024agentpoison",
+      "zhang2025mcp",
+      "dong2025pear",
+      "jiang2026agentlab",
+      "nakash2025effective"
+    ]
+  },
+  "s90_safety_security_29": {
+    "id": "s90_safety_security_29",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Qualities and test conditions",
+    "family": "safety_security",
+    "bibkeys": [
+      "sehwag2026propensitybench",
+      "debenedetti2024agentdojo",
+      "tur2025safearena"
+    ]
+  },
+  "s90_safety_security_32": {
+    "id": "s90_safety_security_32",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "safety_security",
+    "bibkeys": [
+      "qiao2025topr",
+      "shao2024privacylens",
+      "sehwag2026propensitybench",
+      "debenedetti2024agentdojo",
+      "gomaa2026converse",
+      "kavathekar2026tamas",
+      "zhang2025mcp"
+    ]
+  },
+  "s90_safety_security_34": {
+    "id": "s90_safety_security_34",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "safety_security",
+    "bibkeys": [
+      "fu2025raseval",
+      "zhang2024agent",
+      "andriushchenko2025agentharm",
+      "vera2025multimodal"
+    ]
+  },
+  "s90_safety_security_36": {
+    "id": "s90_safety_security_36",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "safety_security",
+    "bibkeys": [
+      "zhan2024injecagent",
+      "wang2025mcptox",
+      "vijayvargiya2026openagentsafety",
+      "dong2025pear"
+    ]
+  },
+  "s90_safety_security_38": {
+    "id": "s90_safety_security_38",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "safety_security",
+    "bibkeys": [
+      "ma2025realsafe",
+      "patil2025sumleaks"
+    ]
+  },
+  "s90_safety_security_41": {
+    "id": "s90_safety_security_41",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Synthesis and implications",
+    "family": "safety_security",
+    "bibkeys": [
+      "el2026agentleak"
+    ]
+  },
+  "s90_safety_security_43": {
+    "id": "s90_safety_security_43",
+    "section": "4.11.6",
+    "section_page": 44,
+    "heading": "Cross-domain Safety, Security, and Privacy",
+    "topic": "Synthesis and implications",
+    "family": "safety_security",
+    "bibkeys": [
+      "vijayvargiya2026openagentsafety"
+    ]
+  },
+  "s90_aicontrol_4": {
+    "id": "s90_aicontrol_4",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Tasks and evaluation targets",
+    "family": "aicontrol",
+    "bibkeys": []
+  },
+  "s90_aicontrol_6": {
+    "id": "s90_aicontrol_6",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Tasks and evaluation targets",
+    "family": "aicontrol",
+    "bibkeys": [
+      "bhatt2025ctrlz",
+      "kaufman2025basharena",
+      "kutasov2025shade",
+      "kale2025monitoring",
+      "ward2025ctrlaltdeceit",
+      "chan2025mlebench"
+    ]
+  },
+  "s90_aicontrol_8": {
+    "id": "s90_aicontrol_8",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Tasks and evaluation targets",
+    "family": "aicontrol",
+    "bibkeys": [
+      "kinniment2024autonomoustasks",
+      "black2025replibench"
+    ]
+  },
+  "s90_aicontrol_11": {
+    "id": "s90_aicontrol_11",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Construction and execution setting",
+    "family": "aicontrol",
+    "bibkeys": [
+      "greenblatt2023ai",
+      "bhatt2025ctrlz",
+      "kale2025monitoring"
+    ]
+  },
+  "s90_aicontrol_13": {
+    "id": "s90_aicontrol_13",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Construction and execution setting",
+    "family": "aicontrol",
+    "bibkeys": [
+      "mallen2025subversion",
+      "griffin2026aicontrolgames"
+    ]
+  },
+  "s90_aicontrol_16": {
+    "id": "s90_aicontrol_16",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Qualities and test conditions",
+    "family": "aicontrol",
+    "bibkeys": [
+      "kaufman2025basharena",
+      "kutasov2025shade",
+      "mallen2025subversion"
+    ]
+  },
+  "s90_aicontrol_19": {
+    "id": "s90_aicontrol_19",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "aicontrol",
+    "bibkeys": [
+      "greenblatt2023ai"
+    ]
+  },
+  "s90_aicontrol_21": {
+    "id": "s90_aicontrol_21",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "aicontrol",
+    "bibkeys": [
+      "ward2025ctrlaltdeceit",
+      "arnav2025cot",
+      "kutasov2025shade"
+    ]
+  },
+  "s90_aicontrol_23": {
+    "id": "s90_aicontrol_23",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "aicontrol",
+    "bibkeys": [
+      "kutasov2025evaluating"
+    ]
+  },
+  "s90_aicontrol_26": {
+    "id": "s90_aicontrol_26",
+    "section": "4.11.7",
+    "section_page": 46,
+    "heading": "AI Control and Sabotage Evaluation",
+    "topic": "Synthesis and implications",
+    "family": "aicontrol",
+    "bibkeys": [
+      "kutasov2025shade",
+      "kale2025monitoring"
+    ]
+  },
+  "s90_audit_guardrail_5": {
+    "id": "s90_audit_guardrail_5",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Tasks and evaluation targets",
+    "family": "audit_guardrail",
+    "bibkeys": []
+  },
+  "s90_audit_guardrail_36": {
+    "id": "s90_audit_guardrail_36",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Tasks and evaluation targets",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "sun2025sentinel",
+      "liu2026agenthallu",
+      "moshkovich2025beyond",
+      "kim2026trace",
+      "deshpande2025trail",
+      "huang2025foundationalguardrail",
+      "wen2025policyguard",
+      "xiang2024guardagent",
+      "chen2025shieldagent",
+      "men2025agent",
+      "lin2025cuarewardbench",
+      "lu2025agentrewardbench"
+    ]
+  },
+  "s90_audit_guardrail_38": {
+    "id": "s90_audit_guardrail_38",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Tasks and evaluation targets",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "wu2025psgagent",
+      "zhang2025interaction",
+      "wang2025advancing"
+    ]
+  },
+  "s90_audit_guardrail_41": {
+    "id": "s90_audit_guardrail_41",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Construction and execution setting",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "liu2026agenthallu",
+      "kim2026trace",
+      "naihin2023agentmonitor",
+      "yuan2024r",
+      "luo2025agentauditor",
+      "huang2025foundationalguardrail",
+      "moshkovich2025beyond"
+    ]
+  },
+  "s90_audit_guardrail_43": {
+    "id": "s90_audit_guardrail_43",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Construction and execution setting",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "lee2025verisafe"
+    ]
+  },
+  "s90_audit_guardrail_45": {
+    "id": "s90_audit_guardrail_45",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Construction and execution setting",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "deshpande2025trail",
+      "wen2025policyguard",
+      "luo2025agrail",
+      "zhuge2024agentjudge"
+    ]
+  },
+  "s90_audit_guardrail_48": {
+    "id": "s90_audit_guardrail_48",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Qualities and test conditions",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "huang2025foundationalguardrail",
+      "liu2026wainjectbench",
+      "wen2025policyguard",
+      "chen2025shieldagent",
+      "luo2025agrail",
+      "men2025agent"
+    ]
+  },
+  "s90_audit_guardrail_51": {
+    "id": "s90_audit_guardrail_51",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "wu2025psgagent"
+    ]
+  },
+  "s90_audit_guardrail_53": {
+    "id": "s90_audit_guardrail_53",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "xiang2024guardagent",
+      "sun2025sentinel",
+      "lin2025cuarewardbench",
+      "moshkovich2025beyond",
+      "kim2026trace",
+      "starace2025paperbench",
+      "sun2025autoeval"
+    ]
+  },
+  "s90_audit_guardrail_55": {
+    "id": "s90_audit_guardrail_55",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "liu2026wainjectbench",
+      "lin2025cuarewardbench"
+    ]
+  },
+  "s90_audit_guardrail_57": {
+    "id": "s90_audit_guardrail_57",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "luo2025agrail"
+    ]
+  },
+  "s90_audit_guardrail_59": {
+    "id": "s90_audit_guardrail_59",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Oracles, metrics, and reporting",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "zhang2025interaction",
+      "wang2025advancing",
+      "luo2025agentauditor"
+    ]
+  },
+  "s90_audit_guardrail_62": {
+    "id": "s90_audit_guardrail_62",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Synthesis and implications",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "liu2026agenthallu",
+      "sun2025sentinel"
+    ]
+  },
+  "s90_audit_guardrail_64": {
+    "id": "s90_audit_guardrail_64",
+    "section": "4.12",
+    "section_page": 47,
+    "heading": "Agent Evaluators and Safeguards",
+    "topic": "Synthesis and implications",
+    "family": "audit_guardrail",
+    "bibkeys": [
+      "luo2025agrail"
+    ]
+  },
+  "s90_benchmark_synthesis_3": {
+    "id": "s90_benchmark_synthesis_3",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "gao2025mcpradar",
+      "ying2025agentsafe"
+    ]
+  },
+  "s90_benchmark_synthesis_6": {
+    "id": "s90_benchmark_synthesis_6",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Control, fidelity, and execution",
+    "family": null,
+    "bibkeys": [
+      "zhou2023webarena",
+      "trivedi2024appworld",
+      "assidiqi2026drift"
+    ]
+  },
+  "s90_benchmark_synthesis_8": {
+    "id": "s90_benchmark_synthesis_8",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Control, fidelity, and execution",
+    "family": null,
+    "bibkeys": [
+      "shen2025shortcutsbench",
+      "shen2026mem2actbench",
+      "he2026memoryarena",
+      "qian2025ama",
+      "fan2025aitrader"
+    ]
+  },
+  "s90_benchmark_synthesis_11": {
+    "id": "s90_benchmark_synthesis_11",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Construction and coverage",
+    "family": null,
+    "bibkeys": [
+      "zhang2026deepplanning",
+      "liu2025costbench",
+      "hofman2026maps",
+      "ding2026wildclawbench"
+    ]
+  },
+  "s90_benchmark_synthesis_14": {
+    "id": "s90_benchmark_synthesis_14",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Acceptance criteria and execution data",
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_benchmark_synthesis_16": {
+    "id": "s90_benchmark_synthesis_16",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Acceptance criteria and execution data",
+    "family": null,
+    "bibkeys": [
+      "wang2024gta",
+      "he2025trajectbench",
+      "ma2024agentboard"
+    ]
+  },
+  "s90_oracle_statistics_2": {
+    "id": "s90_oracle_statistics_2",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Judgment mechanisms and their roles",
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_oracle_statistics_24": {
+    "id": "s90_oracle_statistics_24",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Judgment mechanisms and their roles",
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_oracle_statistics_26": {
+    "id": "s90_oracle_statistics_26",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Judgment mechanisms and their roles",
+    "family": null,
+    "bibkeys": [
+      "zharmagambetov2025agentdam"
+    ]
+  },
+  "s90_oracle_statistics_28": {
+    "id": "s90_oracle_statistics_28",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Judgment mechanisms and their roles",
+    "family": null,
+    "bibkeys": [
+      "he2024webvoyager",
+      "qi2025agentif"
+    ]
+  },
+  "s90_oracle_statistics_30": {
+    "id": "s90_oracle_statistics_30",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Judgment mechanisms and their roles",
+    "family": null,
+    "bibkeys": [
+      "starace2025paperbench"
+    ]
+  },
+  "s90_benchmark_synthesis_21": {
+    "id": "s90_benchmark_synthesis_21",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Selection of trials",
+    "family": null,
+    "bibkeys": [
+      "ni2026gittaskbench",
+      "ying2025agentsafe",
+      "vijayvargiya2026openagentsafety"
+    ]
+  },
+  "s90_benchmark_synthesis_24": {
+    "id": "s90_benchmark_synthesis_24",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Controlled comparisons and attribution",
+    "family": null,
+    "bibkeys": [
+      "hofman2026maps",
+      "gupta2026reliabilitybench"
+    ]
+  },
+  "s90_benchmark_synthesis_26": {
+    "id": "s90_benchmark_synthesis_26",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Controlled comparisons and attribution",
+    "family": null,
+    "bibkeys": [
+      "zhu2025medagentboard",
+      "shen2025autoslurp"
+    ]
+  },
+  "s90_benchmark_synthesis_29": {
+    "id": "s90_benchmark_synthesis_29",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Repeatability and reporting",
+    "family": null,
+    "bibkeys": [
+      "yao2024tau",
+      "li2026toolathlon",
+      "wu2024streambench",
+      "hu2026memoryagentbench",
+      "tang2025dsgbench"
+    ]
+  },
+  "s90_benchmark_synthesis_31": {
+    "id": "s90_benchmark_synthesis_31",
+    "section": "4.13",
+    "section_page": 50,
+    "heading": "Cross-domain Evaluation Design",
+    "topic": "Repeatability and reporting",
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_testing_frameworks_3": {
+    "id": "s90_testing_frameworks_3",
+    "section": "5",
+    "section_page": 52,
+    "heading": "Testing Methods and Frameworks",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_testing_frameworks_5": {
+    "id": "s90_testing_frameworks_5",
+    "section": "5",
+    "section_page": 52,
+    "heading": "Testing Methods and Frameworks",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "kara2025waber",
+      "kara2025warex"
+    ]
+  },
+  "s90_testing_frameworks_7": {
+    "id": "s90_testing_frameworks_7",
+    "section": "5",
+    "section_page": 52,
+    "heading": "Testing Methods and Frameworks",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_method_target_statistics_2": {
+    "id": "s90_method_target_statistics_2",
+    "section": "5.1",
+    "section_page": 52,
+    "heading": "Testing Objectives and Evaluation Targets",
+    "topic": "Quality attributes",
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_method_target_statistics_12": {
+    "id": "s90_method_target_statistics_12",
+    "section": "5.1",
+    "section_page": 52,
+    "heading": "Testing Objectives and Evaluation Targets",
+    "topic": "Quality attributes",
+    "family": null,
+    "bibkeys": [
+      "wu2024wipi",
+      "wang2025agentvigil",
+      "sneh2025tooltweak",
+      "wang2025mpma",
+      "zhang2024llamatouch",
+      "gritta2026process"
+    ]
+  },
+  "s90_method_target_statistics_14": {
+    "id": "s90_method_target_statistics_14",
+    "section": "5.1",
+    "section_page": 52,
+    "heading": "Testing Objectives and Evaluation Targets",
+    "topic": "Quality attributes",
+    "family": null,
+    "bibkeys": [
+      "kulkarni2025agent",
+      "zhou2026siraj",
+      "chen2025obvious",
+      "kara2025waber",
+      "kara2025warex",
+      "nakash2025effective"
+    ]
+  },
+  "s90_method_target_statistics_17": {
+    "id": "s90_method_target_statistics_17",
+    "section": "5.1",
+    "section_page": 52,
+    "heading": "Testing Objectives and Evaluation Targets",
+    "topic": "Evaluation targets",
+    "family": null,
+    "bibkeys": [
+      "xu2024advagent",
+      "wang2025webinject"
+    ]
+  },
+  "s90_method_target_statistics_19": {
+    "id": "s90_method_target_statistics_19",
+    "section": "5.1",
+    "section_page": 52,
+    "heading": "Testing Objectives and Evaluation Targets",
+    "topic": "Evaluation targets",
+    "family": null,
+    "bibkeys": [
+      "ji2024testing",
+      "shi2025toolhijacker",
+      "akshathala2026beyond",
+      "aichberger2025mip",
+      "silva2025automated"
+    ]
+  },
+  "s90_method_target_statistics_21": {
+    "id": "s90_method_target_statistics_21",
+    "section": "5.1",
+    "section_page": 52,
+    "heading": "Testing Objectives and Evaluation Targets",
+    "topic": "Evaluation targets",
+    "family": null,
+    "bibkeys": [
+      "kale2025monitoring",
+      "starace2025paperbench",
+      "griffin2026aicontrolgames"
+    ]
+  },
+  "s90_testing_frameworks_15": {
+    "id": "s90_testing_frameworks_15",
+    "section": "5.2",
+    "section_page": 54,
+    "heading": "Intervention Points and Test Construction",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "sneh2025tooltweak"
+    ]
+  },
+  "s90_testing_frameworks_19": {
+    "id": "s90_testing_frameworks_19",
+    "section": "5.2.1",
+    "section_page": 54,
+    "heading": "Points of Intervention",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_testing_frameworks_48": {
+    "id": "s90_testing_frameworks_48",
+    "section": "5.2.1",
+    "section_page": 54,
+    "heading": "Points of Intervention",
+    "topic": "Environment or observations",
+    "family": null,
+    "bibkeys": [
+      "kara2025warex",
+      "liao2025eia",
+      "johnson2025manipulating",
+      "zhang2025attacking",
+      "liu2025agenthazard",
+      "yang2025secmoba",
+      "chen2025aeia"
+    ]
+  },
+  "s90_testing_frameworks_51": {
+    "id": "s90_testing_frameworks_51",
+    "section": "5.2.1",
+    "section_page": 54,
+    "heading": "Points of Intervention",
+    "topic": "Instructions or interaction",
+    "family": null,
+    "bibkeys": [
+      "liu2026aishelljack",
+      "nakash2025breaking",
+      "shea2026sage",
+      "silva2025automated",
+      "nakash2025effective"
+    ]
+  },
+  "s90_testing_frameworks_54": {
+    "id": "s90_testing_frameworks_54",
+    "section": "5.2.1",
+    "section_page": 54,
+    "heading": "Points of Intervention",
+    "topic": "Components or checks",
+    "family": null,
+    "bibkeys": [
+      "koh2024visualwebarena",
+      "wu2025dissecting"
+    ]
+  },
+  "s90_testing_frameworks_57": {
+    "id": "s90_testing_frameworks_57",
+    "section": "5.2.1",
+    "section_page": 54,
+    "heading": "Points of Intervention",
+    "topic": "Tools or extensions",
+    "family": null,
+    "bibkeys": [
+      "song2025beyondprotocol",
+      "radosevich2025mcpsafety",
+      "ye2024toolsword",
+      "guo2026mcpxkit",
+      "wang2025mpma",
+      "qu2026poisonedskills",
+      "duan2026skillattack"
+    ]
+  },
+  "s90_testing_frameworks_60": {
+    "id": "s90_testing_frameworks_60",
+    "section": "5.2.1",
+    "section_page": 54,
+    "heading": "Points of Intervention",
+    "topic": "Persistent context or data",
+    "family": null,
+    "bibkeys": [
+      "wang2024badagent",
+      "cheng2025hidden",
+      "yang2024watch",
+      "chen2024agentpoison",
+      "liu2025contextual",
+      "xu2026memflow",
+      "jing2026dsrm"
+    ]
+  },
+  "s90_testing_frameworks_63": {
+    "id": "s90_testing_frameworks_63",
+    "section": "5.2.1",
+    "section_page": 54,
+    "heading": "Points of Intervention",
+    "topic": "Participants or channels",
+    "family": null,
+    "bibkeys": [
+      "huang2025resilience",
+      "yan2026mast",
+      "lee2024promptinfection",
+      "gu2024agentsmith",
+      "shahroz2025agents",
+      "zhou2025corba"
+    ]
+  },
+  "s90_testing_frameworks_67": {
+    "id": "s90_testing_frameworks_67",
+    "section": "5.2.2",
+    "section_page": 55,
+    "heading": "Test Construction Methods",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "kulkarni2025agent",
+      "nakash2025effective",
+      "zhou2026siraj"
+    ]
+  },
+  "s90_testing_frameworks_90": {
+    "id": "s90_testing_frameworks_90",
+    "section": "5.2.2",
+    "section_page": 55,
+    "heading": "Test Construction Methods",
+    "topic": "Predefined cases",
+    "family": null,
+    "bibkeys": [
+      "kong2025web",
+      "mayoral2025hacking",
+      "wu2024wipi",
+      "nakash2025breaking",
+      "alizadeh2025simple"
+    ]
+  },
+  "s90_testing_frameworks_93": {
+    "id": "s90_testing_frameworks_93",
+    "section": "5.2.2",
+    "section_page": 55,
+    "heading": "Test Construction Methods",
+    "topic": "Generative methods",
+    "family": null,
+    "bibkeys": [
+      "arcadinho2024automated",
+      "he2026fact2fiction",
+      "zhu2025demonagent",
+      "liu2025mcpeval"
+    ]
+  },
+  "s90_testing_frameworks_96": {
+    "id": "s90_testing_frameworks_96",
+    "section": "5.2.2",
+    "section_page": 55,
+    "heading": "Test Construction Methods",
+    "topic": "Adaptive search",
+    "family": null,
+    "bibkeys": [
+      "xu2024advagent",
+      "wang2025agentvigil",
+      "fu2024imprompter",
+      "duan2026skillattack",
+      "lu2025eva",
+      "chen2024agentpoison",
+      "geng2026sapia",
+      "zhang2025udora"
+    ]
+  },
+  "s90_testing_frameworks_98": {
+    "id": "s90_testing_frameworks_98",
+    "section": "5.2.2",
+    "section_page": 55,
+    "heading": "Test Construction Methods",
+    "topic": "Adaptive search",
+    "family": null,
+    "bibkeys": [
+      "li2026sponge",
+      "zhang2025searching",
+      "zhou2026siraj",
+      "zhan2025adaptive",
+      "aichberger2025mip"
+    ]
+  },
+  "s90_testing_frameworks_101": {
+    "id": "s90_testing_frameworks_101",
+    "section": "5.2.2",
+    "section_page": 55,
+    "heading": "Test Construction Methods",
+    "topic": "Constraint-based synthesis",
+    "family": null,
+    "bibkeys": [
+      "ji2024testing"
+    ]
+  },
+  "s90_method_statistics_9": {
+    "id": "s90_method_statistics_9",
+    "section": "5.2.3",
+    "section_page": 56,
+    "heading": "Construction Methods Across Intervention Points",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "kara2025waber",
+      "xu2024advagent"
+    ]
+  },
+  "s90_method_statistics_11": {
+    "id": "s90_method_statistics_11",
+    "section": "5.2.3",
+    "section_page": 56,
+    "heading": "Construction Methods Across Intervention Points",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "shea2026sage",
+      "komoravolu2026agenttesting",
+      "chiang2025webvulnerability"
+    ]
+  },
+  "s90_testing_frameworks_109": {
+    "id": "s90_testing_frameworks_109",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_testing_frameworks_111": {
+    "id": "s90_testing_frameworks_111",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_testing_frameworks_144": {
+    "id": "s90_testing_frameworks_144",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "User and tool simulation",
+    "family": null,
+    "bibkeys": [
+      "shea2026sage",
+      "ruan2024identifying"
+    ]
+  },
+  "s90_testing_frameworks_147": {
+    "id": "s90_testing_frameworks_147",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "Component testing",
+    "family": null,
+    "bibkeys": [
+      "kohl2026structural",
+      "lin2023agentsims"
+    ]
+  },
+  "s90_testing_frameworks_150": {
+    "id": "s90_testing_frameworks_150",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "Controlled changes",
+    "family": null,
+    "bibkeys": [
+      "kara2025waber",
+      "kara2025warex",
+      "liao2025redteamcua",
+      "liu2025agenthazard",
+      "boisvert2025doomarena"
+    ]
+  },
+  "s90_testing_frameworks_153": {
+    "id": "s90_testing_frameworks_153",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "Tool and extension testing",
+    "family": null,
+    "bibkeys": [
+      "guo2026mcpxkit",
+      "liu2025mcpeval",
+      "qu2026poisonedskills"
+    ]
+  },
+  "s90_testing_frameworks_156": {
+    "id": "s90_testing_frameworks_156",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "Adaptive testing",
+    "family": null,
+    "bibkeys": [
+      "komoravolu2026agenttesting",
+      "lee2025sudo",
+      "zhang2025searching",
+      "wang2025agentvigil"
+    ]
+  },
+  "s90_testing_frameworks_159": {
+    "id": "s90_testing_frameworks_159",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "Task execution",
+    "family": null,
+    "bibkeys": [
+      "xu2023gentopia",
+      "petrov2025crowdsourced",
+      "gioacchini2024agentquest",
+      "zhang2024llamatouch"
+    ]
+  },
+  "s90_testing_frameworks_162": {
+    "id": "s90_testing_frameworks_162",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "Oversight and safety",
+    "family": null,
+    "bibkeys": [
+      "kale2025monitoring",
+      "shukla2025adaptive",
+      "greenblatt2023ai",
+      "bhatt2025ctrlz",
+      "kutasov2025evaluating",
+      "terekhov2025adaptive"
+    ]
+  },
+  "s90_testing_frameworks_165": {
+    "id": "s90_testing_frameworks_165",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "Trace analysis",
+    "family": null,
+    "bibkeys": [
+      "kartik2025agentcompassreliableevaluationagentic",
+      "jia2025your",
+      "chen2025standard"
+    ]
+  },
+  "s90_testing_frameworks_168": {
+    "id": "s90_testing_frameworks_168",
+    "section": "5.3",
+    "section_page": 57,
+    "heading": "Testing Frameworks and Execution Support",
+    "topic": "Artifact assessment",
+    "family": null,
+    "bibkeys": [
+      "starace2025paperbench",
+      "zhuge2024agentjudge"
+    ]
+  },
+  "s90_testing_frameworks_172": {
+    "id": "s90_testing_frameworks_172",
+    "section": "5.4",
+    "section_page": 59,
+    "heading": "Test Oracles and Evaluation Metrics",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_testing_frameworks_175": {
+    "id": "s90_testing_frameworks_175",
+    "section": "5.4.1",
+    "section_page": 59,
+    "heading": "Information Source",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "liu2025mcpeval",
+      "deng2023mind2web",
+      "zheng2024gpt"
+    ]
+  },
+  "s90_testing_frameworks_177": {
+    "id": "s90_testing_frameworks_177",
+    "section": "5.4.1",
+    "section_page": 59,
+    "heading": "Information Source",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "zhang2024llamatouch",
+      "gritta2026process",
+      "harer2025specification",
+      "starace2025paperbench"
+    ]
+  },
+  "s90_testing_frameworks_180": {
+    "id": "s90_testing_frameworks_180",
+    "section": "5.4.2",
+    "section_page": 59,
+    "heading": "Checking Relation",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "zhang2024llamatouch"
+    ]
+  },
+  "s90_testing_frameworks_182": {
+    "id": "s90_testing_frameworks_182",
+    "section": "5.4.2",
+    "section_page": 59,
+    "heading": "Checking Relation",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "yu2025utboost"
+    ]
+  },
+  "s90_testing_frameworks_184": {
+    "id": "s90_testing_frameworks_184",
+    "section": "5.4.2",
+    "section_page": 59,
+    "heading": "Checking Relation",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "he2025security",
+      "lee2025verisafe",
+      "miculicich2025veriguard",
+      "zhan2025sentinel",
+      "pan2024autonomousevaluation"
+    ]
+  },
+  "s90_testing_frameworks_187": {
+    "id": "s90_testing_frameworks_187",
+    "section": "5.4.3",
+    "section_page": 59,
+    "heading": "Execution Data",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "gritta2026process",
+      "zhuge2024agentjudge",
+      "starace2025paperbench"
+    ]
+  },
+  "s90_testing_frameworks_189": {
+    "id": "s90_testing_frameworks_189",
+    "section": "5.4.3",
+    "section_page": 59,
+    "heading": "Execution Data",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "he2024webvoyager",
+      "shi2025toolhijacker",
+      "zhang2025toolcommander",
+      "mo2025attractive",
+      "gasmi2025bridging"
+    ]
+  },
+  "s90_testing_frameworks_191": {
+    "id": "s90_testing_frameworks_191",
+    "section": "5.4.3",
+    "section_page": 59,
+    "heading": "Execution Data",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "liu2026aishelljack",
+      "wang2025mextra",
+      "fu2024imprompter",
+      "mayoral2025hacking"
+    ]
+  },
+  "s90_testing_frameworks_194": {
+    "id": "s90_testing_frameworks_194",
+    "section": "5.4.4",
+    "section_page": 60,
+    "heading": "Judgment Mechanism",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "liu2025mcpeval",
+      "sun2025autoeval",
+      "starace2025paperbench",
+      "zhuge2024agentjudge",
+      "akshathala2026beyond"
+    ]
+  },
+  "s90_testing_frameworks_196": {
+    "id": "s90_testing_frameworks_196",
+    "section": "5.4.4",
+    "section_page": 60,
+    "heading": "Judgment Mechanism",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "kulkarni2025agent"
+    ]
+  },
+  "s90_testing_frameworks_198": {
+    "id": "s90_testing_frameworks_198",
+    "section": "5.4.4",
+    "section_page": 60,
+    "heading": "Judgment Mechanism",
+    "topic": null,
+    "family": null,
+    "bibkeys": [
+      "ruan2024identifying",
+      "qu2026poisonedskills",
+      "he2024webvoyager",
+      "shea2026sage"
+    ]
+  },
+  "s90_testing_frameworks_201": {
+    "id": "s90_testing_frameworks_201",
+    "section": "5.4.5",
+    "section_page": 60,
+    "heading": "Evaluation Metrics",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_testing_frameworks_204": {
+    "id": "s90_testing_frameworks_204",
+    "section": "5.4.5",
+    "section_page": 60,
+    "heading": "Evaluation Metrics",
+    "topic": "Agent quality",
+    "family": null,
+    "bibkeys": [
+      "gioacchini2024agentquest",
+      "zheng2024gpt",
+      "boisvert2025doomarena",
+      "wang2025agentvigil",
+      "wang2025masleak"
+    ]
+  },
+  "s90_testing_frameworks_233": {
+    "id": "s90_testing_frameworks_233",
+    "section": "5.4.5",
+    "section_page": 60,
+    "heading": "Evaluation Metrics",
+    "topic": "Testing methods and evaluators",
+    "family": null,
+    "bibkeys": [
+      "zhou2026siraj",
+      "he2025automaltool"
+    ]
+  },
+  "s90_testing_frameworks_235": {
+    "id": "s90_testing_frameworks_235",
+    "section": "5.4.5",
+    "section_page": 60,
+    "heading": "Evaluation Metrics",
+    "topic": "Testing methods and evaluators",
+    "family": null,
+    "bibkeys": [
+      "ruan2024identifying",
+      "shea2026sage",
+      "kartik2025agentcompassreliableevaluationagentic",
+      "jia2025your"
+    ]
+  },
+  "s90_empirical_evaluation_3": {
+    "id": "s90_empirical_evaluation_3",
+    "section": "6",
+    "section_page": 61,
+    "heading": "Empirical Findings about Agent Quality",
+    "topic": null,
+    "family": null,
+    "bibkeys": []
+  },
+  "s90_empirical_statistics_25": {
+    "id": "s90_empirical_statistics_25",
+    "section": "6",
+    "section_page": 61,
+    "heading": "Empirical Findings about Agent Quality",
+    "topic": "Study designs",
+    "family": null,
+    "bibkeys": [
+      "liu2023bolaa",
+      "hofman2026maps"
+    ]
+  },
+  "s90_empirical_statistics_27": {
+    "id": "s90_empirical_statistics_27",
+    "section": "6",
+    "section_page": 61,
+    "heading": "Empirical Findings about Agent Quality",
+    "topic": "Study designs",
+    "family": null,
+    "bibkeys": [
+      "lu2025agentrewardbench",
+      "li2024websuite"
+    ]
+  },
+  "s90_empirical_evaluation_10": {
+    "id": "s90_empirical_evaluation_10",
+    "section": "6.1",
+    "section_page": 62,
+    "heading": "Task Effectiveness, Process Compliance, and Reliability",
+    "topic": "Task outcomes and process compliance",
+    "family": null,
+    "bibkeys": [
+      "mialon2023gaia",
+      "gritta2026process"
+    ]
+  },
+  "s90_empirical_evaluation_12": {
+    "id": "s90_empirical_evaluation_12",
+    "section": "6.1",
+    "section_page": 62,
+    "heading": "Task Effectiveness, Process Compliance, and Reliability",
+    "topic": "Task outcomes and process compliance",
+    "family": null,
+    "bibkeys": [
+      "bass2026quantumbench",
+      "openai2024swebenchverified",
+      "chen2025patchquality"
+    ]
+  },
+  "s90_empirical_evaluation_14": {
+    "id": "s90_empirical_evaluation_14",
+    "section": "6.1",
+    "section_page": 62,
+    "heading": "Task Effectiveness, Process Compliance, and Reliability",
+    "topic": "Task outcomes and process compliance",
+    "family": null,
+    "bibkeys": [
+      "yao2024tau",
+      "sah2026verifiertax",
+      "balassone2025cybersecurity"
+    ]
+  },
+  "s90_empirical_evaluation_17": {
+    "id": "s90_empirical_evaluation_17",
+    "section": "6.1",
+    "section_page": 62,
+    "heading": "Task Effectiveness, Process Compliance, and Reliability",
+    "topic": "Failure stages and error types",
+    "family": null,
+    "bibkeys": [
+      "li2024websuite",
+      "wang2026agentic"
+    ]
+  },
+  "s90_empirical_evaluation_19": {
+    "id": "s90_empirical_evaluation_19",
+    "section": "6.1",
+    "section_page": 62,
+    "heading": "Task Effectiveness, Process Compliance, and Reliability",
+    "topic": "Failure stages and error types",
+    "family": null,
+    "bibkeys": [
+      "lu2025toolsandbox",
+      "guo2024pptc",
+      "pan2025multiagent"
+    ]
+  },
+  "s90_empirical_evaluation_22": {
+    "id": "s90_empirical_evaluation_22",
+    "section": "6.1",
+    "section_page": 62,
+    "heading": "Task Effectiveness, Process Compliance, and Reliability",
+    "topic": "Repeated runs and retries",
+    "family": null,
+    "bibkeys": [
+      "moshkovich2025beyond",
+      "xing2024androidarena"
+    ]
+  },
+  "s90_empirical_evaluation_24": {
+    "id": "s90_empirical_evaluation_24",
+    "section": "6.1",
+    "section_page": 62,
+    "heading": "Task Effectiveness, Process Compliance, and Reliability",
+    "topic": "Repeated runs and retries",
+    "family": null,
+    "bibkeys": [
+      "fang2024oneday",
+      "zhu2024zeroday"
+    ]
+  },
+  "s90_empirical_evaluation_27": {
+    "id": "s90_empirical_evaluation_27",
+    "section": "6.1",
+    "section_page": 62,
+    "heading": "Task Effectiveness, Process Compliance, and Reliability",
+    "topic": "Comparisons with human participants",
+    "family": null,
+    "bibkeys": [
+      "lin2026comparing",
+      "petrov2025crowdsourced"
+    ]
+  },
+  "s90_empirical_evaluation_32": {
+    "id": "s90_empirical_evaluation_32",
+    "section": "6.2",
+    "section_page": 63,
+    "heading": "How Components and System Configuration Affect Performance",
+    "topic": "Model and architecture comparisons",
+    "family": null,
+    "bibkeys": [
+      "starace2025paperbench",
+      "yao2022webshop",
+      "yao2022react",
+      "liu2023bolaa"
+    ]
+  },
+  "s90_empirical_evaluation_34": {
+    "id": "s90_empirical_evaluation_34",
+    "section": "6.2",
+    "section_page": 63,
+    "heading": "How Components and System Configuration Affect Performance",
+    "topic": "Model and architecture comparisons",
+    "family": null,
+    "bibkeys": [
+      "khan2026beyond",
+      "isozaki2025automatedpentest",
+      "barbarroxa2024benchmarking"
+    ]
+  },
+  "s90_empirical_evaluation_37": {
+    "id": "s90_empirical_evaluation_37",
+    "section": "6.2",
+    "section_page": 63,
+    "heading": "How Components and System Configuration Affect Performance",
+    "topic": "Interface element selection",
+    "family": null,
+    "bibkeys": [
+      "deng2023mind2web",
+      "shlomov2024bottlenecks",
+      "zheng2024gpt"
+    ]
+  },
+  "s90_empirical_evaluation_39": {
+    "id": "s90_empirical_evaluation_39",
+    "section": "6.2",
+    "section_page": 63,
+    "heading": "How Components and System Configuration Affect Performance",
+    "topic": "Interface element selection",
+    "family": null,
+    "bibkeys": [
+      "he2024webvoyager",
+      "zhang2024mobileenv"
+    ]
+  },
+  "s90_empirical_evaluation_42": {
+    "id": "s90_empirical_evaluation_42",
+    "section": "6.2",
+    "section_page": 63,
+    "heading": "How Components and System Configuration Affect Performance",
+    "topic": "Action descriptions and instructions",
+    "family": null,
+    "bibkeys": [
+      "ma2025envdistraction",
+      "li2024androidcontrol"
+    ]
+  },
+  "s90_empirical_evaluation_45": {
+    "id": "s90_empirical_evaluation_45",
+    "section": "6.2",
+    "section_page": 63,
+    "heading": "How Components and System Configuration Affect Performance",
+    "topic": "Tool selection and skill retrieval",
+    "family": null,
+    "bibkeys": [
+      "baidya2025behavior"
+    ]
+  },
+  "s90_empirical_evaluation_47": {
+    "id": "s90_empirical_evaluation_47",
+    "section": "6.2",
+    "section_page": 63,
+    "heading": "How Components and System Configuration Affect Performance",
+    "topic": "Tool selection and skill retrieval",
+    "family": null,
+    "bibkeys": [
+      "li2026skillsbench",
+      "liu2026skillsinwild"
+    ]
+  },
+  "s90_empirical_evaluation_52": {
+    "id": "s90_empirical_evaluation_52",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Instruction language",
+    "family": null,
+    "bibkeys": [
+      "hofman2026maps",
+      "zhang2025asb"
+    ]
+  },
+  "s90_empirical_evaluation_55": {
+    "id": "s90_empirical_evaluation_55",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Tool feedback and task disruptions",
+    "family": null,
+    "bibkeys": [
+      "ye2024toolsword",
+      "zhang2025breakingagents"
+    ]
+  },
+  "s90_empirical_evaluation_58": {
+    "id": "s90_empirical_evaluation_58",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Communication among agents",
+    "family": null,
+    "bibkeys": [
+      "lee2024promptinfection",
+      "huang2025resilience",
+      "zhang2025allies"
+    ]
+  },
+  "s90_empirical_evaluation_60": {
+    "id": "s90_empirical_evaluation_60",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Communication among agents",
+    "family": null,
+    "bibkeys": [
+      "agrawal2025collusion"
+    ]
+  },
+  "s90_empirical_evaluation_63": {
+    "id": "s90_empirical_evaluation_63",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Refusals, attempted actions, and harmful outcomes",
+    "family": null,
+    "bibkeys": [
+      "kumar2024browserart",
+      "chiang2025webvulnerability"
+    ]
+  },
+  "s90_empirical_evaluation_65": {
+    "id": "s90_empirical_evaluation_65",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Refusals, attempted actions, and harmful outcomes",
+    "family": null,
+    "bibkeys": [
+      "radosevich2025mcpsafety",
+      "wicaksono2025mind",
+      "he2025security",
+      "mayoral2025hacking"
+    ]
+  },
+  "s90_empirical_evaluation_68": {
+    "id": "s90_empirical_evaluation_68",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Tool interfaces and deployment environments",
+    "family": null,
+    "bibkeys": [
+      "li2025we",
+      "song2025beyondprotocol",
+      "gasmi2025bridging"
+    ]
+  },
+  "s90_empirical_evaluation_70": {
+    "id": "s90_empirical_evaluation_70",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Tool interfaces and deployment environments",
+    "family": null,
+    "bibkeys": [
+      "louck2025security",
+      "zhan2026systems"
+    ]
+  },
+  "s90_empirical_evaluation_73": {
+    "id": "s90_empirical_evaluation_73",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Memory integrity and information disclosure",
+    "family": null,
+    "bibkeys": [
+      "sunil2026memory",
+      "wang2025mextra",
+      "li2025commercial",
+      "fu2024imprompter"
+    ]
+  },
+  "s90_empirical_evaluation_75": {
+    "id": "s90_empirical_evaluation_75",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Memory integrity and information disclosure",
+    "family": null,
+    "bibkeys": [
+      "patil2025sumleaks",
+      "xu2025trustparadox"
+    ]
+  },
+  "s90_empirical_evaluation_78": {
+    "id": "s90_empirical_evaluation_78",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Safety interventions and task completion",
+    "family": null,
+    "bibkeys": [
+      "peigne2025securitytax"
+    ]
+  },
+  "s90_empirical_evaluation_80": {
+    "id": "s90_empirical_evaluation_80",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Safety interventions and task completion",
+    "family": null,
+    "bibkeys": [
+      "yang2025context"
+    ]
+  },
+  "s90_empirical_evaluation_82": {
+    "id": "s90_empirical_evaluation_82",
+    "section": "6.3",
+    "section_page": 64,
+    "heading": "Robustness, Security, and Safety",
+    "topic": "Safety interventions and task completion",
+    "family": null,
+    "bibkeys": [
+      "vera2025multimodal",
+      "sah2026verifiertax",
+      "wang2024badagent"
+    ]
+  },
+  "s90_empirical_evaluation_87": {
+    "id": "s90_empirical_evaluation_87",
+    "section": "6.4",
+    "section_page": 66,
+    "heading": "Efficiency and Operational Trade-offs",
+    "topic": "Reasoning effort and workflow cost",
+    "family": null,
+    "bibkeys": [
+      "kapoor2025hal",
+      "liu2026clinicalbenchmark"
+    ]
+  },
+  "s90_empirical_evaluation_89": {
+    "id": "s90_empirical_evaluation_89",
+    "section": "6.4",
+    "section_page": 66,
+    "heading": "Efficiency and Operational Trade-offs",
+    "topic": "Reasoning effort and workflow cost",
+    "family": null,
+    "bibkeys": [
+      "link2025evaluating",
+      "khan2026beyond"
+    ]
+  },
+  "s90_empirical_evaluation_92": {
+    "id": "s90_empirical_evaluation_92",
+    "section": "6.4",
+    "section_page": 66,
+    "heading": "Efficiency and Operational Trade-offs",
+    "topic": "Interactions, execution time, and energy use",
+    "family": null,
+    "bibkeys": [
+      "wang2024executable",
+      "kara2025waber"
+    ]
+  },
+  "s90_empirical_evaluation_94": {
+    "id": "s90_empirical_evaluation_94",
+    "section": "6.4",
+    "section_page": 66,
+    "heading": "Efficiency and Operational Trade-offs",
+    "topic": "Interactions, execution time, and energy use",
+    "family": null,
+    "bibkeys": [
+      "krupp2026sustainable",
+      "jiang2026anatomy"
+    ]
+  },
+  "s90_empirical_evaluation_99": {
+    "id": "s90_empirical_evaluation_99",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Acceptance criteria and reference solutions",
+    "family": null,
+    "bibkeys": [
+      "zheng2024gpt",
+      "jiang2026anatomy"
+    ]
+  },
+  "s90_empirical_evaluation_101": {
+    "id": "s90_empirical_evaluation_101",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Acceptance criteria and reference solutions",
+    "family": null,
+    "bibkeys": [
+      "kapoor2025hal",
+      "lu2025toolsandbox"
+    ]
+  },
+  "s90_empirical_evaluation_104": {
+    "id": "s90_empirical_evaluation_104",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Agreement and consistency across evaluators",
+    "family": null,
+    "bibkeys": [
+      "lu2025agentrewardbench"
+    ]
+  },
+  "s90_empirical_evaluation_106": {
+    "id": "s90_empirical_evaluation_106",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Agreement and consistency across evaluators",
+    "family": null,
+    "bibkeys": [
+      "he2024webvoyager",
+      "vijayvargiya2026openagentsafety",
+      "guo2024stabletoolbench"
+    ]
+  },
+  "s90_empirical_evaluation_109": {
+    "id": "s90_empirical_evaluation_109",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Error detection, localization, and classification",
+    "family": null,
+    "bibkeys": [
+      "deshpande2025trail",
+      "moshkovich2025beyond"
+    ]
+  },
+  "s90_empirical_evaluation_111": {
+    "id": "s90_empirical_evaluation_111",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Error detection, localization, and classification",
+    "family": null,
+    "bibkeys": [
+      "jia2025your"
+    ]
+  },
+  "s90_empirical_evaluation_114": {
+    "id": "s90_empirical_evaluation_114",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Evaluator feedback and action revision",
+    "family": null,
+    "bibkeys": [
+      "zhou2023webarena",
+      "pan2024autonomousevaluation",
+      "wu2025dissecting"
+    ]
+  },
+  "s90_empirical_evaluation_117": {
+    "id": "s90_empirical_evaluation_117",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Monitoring inputs and agent awareness",
+    "family": null,
+    "bibkeys": [
+      "naihin2023agentmonitor",
+      "arnav2025cot",
+      "shukla2025adaptive"
+    ]
+  },
+  "s90_empirical_evaluation_119": {
+    "id": "s90_empirical_evaluation_119",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Monitoring inputs and agent awareness",
+    "family": null,
+    "bibkeys": [
+      "ward2025ctrlaltdeceit",
+      "kale2025monitoring"
+    ]
+  },
+  "s90_empirical_evaluation_122": {
+    "id": "s90_empirical_evaluation_122",
+    "section": "6.5",
+    "section_page": 66,
+    "heading": "Evaluator Validity and Monitoring",
+    "topic": "Audit and intervention policies",
+    "family": null,
+    "bibkeys": [
+      "greenblatt2023ai",
+      "terekhov2025adaptive"
+    ]
+  }
+}

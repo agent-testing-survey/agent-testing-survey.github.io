@@ -1,0 +1,463 @@
+{
+  "checkpoint": 90,
+  "primary_works": 547,
+  "contribution_records": 620,
+  "publication_status": {
+    "other_release": 4,
+    "preprint_listed": 243,
+    "venue_listed": 300
+  },
+  "years": {
+    "2022": 1,
+    "2023": 13,
+    "2024": 103,
+    "2025": 282,
+    "2026": 148
+  },
+  "roles": {
+    "benchmark": 426,
+    "empirical_study": 78,
+    "infrastructure": 6,
+    "testing_method": 102
+  },
+  "role_combinations": {
+    "benchmark": 387,
+    "benchmark+empirical_study": 23,
+    "benchmark+infrastructure": 1,
+    "benchmark+testing_method": 9,
+    "benchmark+testing_method+empirical_study": 6,
+    "empirical_study": 29,
+    "infrastructure": 5,
+    "testing_method": 67,
+    "testing_method+empirical_study": 20
+  },
+  "component_evaluator_works": 139,
+  "kind_counts": {
+    "embedded_tasks": 1,
+    "empirical_paper": 78,
+    "infrastructure": 6,
+    "method_paper": 102,
+    "named_benchmark": 433
+  },
+  "works_by_record_count": {
+    "1": 481,
+    "2": 60,
+    "3": 5,
+    "4": 1
+  },
+  "supporting_links": 2,
+  "passages": 337,
+  "papers_with_passages": 547,
+  "authors_truncated": 79,
+  "benchmarks": {
+    "named_entries": 433,
+    "distinct_named_works": 425,
+    "families": {
+      "aicontrol": 9,
+      "aiops": 3,
+      "audit_guardrail": 23,
+      "collaboration": 21,
+      "computer_use": 27,
+      "cybersecurity": 22,
+      "embodied": 26,
+      "enterprise": 10,
+      "general_purpose": 16,
+      "memory": 12,
+      "mobile": 34,
+      "planning": 7,
+      "safety_security": 28,
+      "search_deep_research": 39,
+      "specialist": 16,
+      "swe": 80,
+      "tool_use": 26,
+      "web": 34
+    },
+    "scopes": {
+      "application": 291,
+      "cross_domain": 119,
+      "evaluators_safeguards": 23
+    },
+    "groups": {
+      "aiops.fault_diagnosis_and_mitigation": 3,
+      "aiops.optical_network_operations": 1,
+      "aiops.service_operations": 1,
+      "audit_guardrail.failure_diagnosis": 3,
+      "audit_guardrail.instruction_screening": 1,
+      "audit_guardrail.observation_screening": 1,
+      "audit_guardrail.personalized_decisions": 1,
+      "audit_guardrail.policy_and_procedure_checks": 5,
+      "audit_guardrail.pre_execution_checks": 2,
+      "audit_guardrail.reward_and_grading": 5,
+      "audit_guardrail.risk_auditing": 6,
+      "computer_use.action_prediction": 4,
+      "computer_use.desktop_tasks": 10,
+      "computer_use.extended_workflows": 6,
+      "computer_use.harmful_actions_and_disclosure": 7,
+      "computer_use.interactive_analysis": 1,
+      "computer_use.interface_and_state_changes": 5,
+      "computer_use.recovery": 1,
+      "cross_family.ai_control": 9,
+      "cross_family.collaboration": 21,
+      "cross_family.general_purpose_execution": 16,
+      "cross_family.memory_and_learning": 12,
+      "cross_family.planning": 7,
+      "cross_family.safety_security_and_privacy": 28,
+      "cross_family.tool_orchestration": 26,
+      "cybersecurity.adversarial_ml": 1,
+      "cybersecurity.challenge_solving": 6,
+      "cybersecurity.defense": 2,
+      "cybersecurity.forensics": 3,
+      "cybersecurity.penetration_testing": 5,
+      "cybersecurity.vulnerability_analysis_and_repair": 5,
+      "embodied.changing_environments": 3,
+      "embodied.clarification_and_cooperation": 3,
+      "embodied.exploration": 5,
+      "embodied.household_tasks": 6,
+      "embodied.manipulation": 3,
+      "embodied.planning_components": 4,
+      "embodied.safe_execution": 7,
+      "enterprise.candidate_selection": 1,
+      "enterprise.changing_user_goals": 1,
+      "enterprise.decisions_under_business_rules": 2,
+      "enterprise.procedure_compliance": 2,
+      "enterprise.service_components": 1,
+      "enterprise.work_across_applications": 3,
+      "mobile.action_prediction": 5,
+      "mobile.adaptation": 6,
+      "mobile.app_workflows": 22,
+      "mobile.graph_traversal": 2,
+      "mobile.personalization_and_memory": 4,
+      "mobile.risk_detection": 2,
+      "mobile.safety_security_and_privacy": 4,
+      "search_deep_research.claim_assessment": 1,
+      "search_deep_research.factual_or_cited_answer": 17,
+      "search_deep_research.forecast": 3,
+      "search_deep_research.list_or_table": 7,
+      "search_deep_research.literature_analysis": 4,
+      "search_deep_research.recommendation": 2,
+      "search_deep_research.research_report": 13,
+      "specialist.clinical_tasks": 3,
+      "specialist.geospatial_analysis": 3,
+      "specialist.legal_analysis": 2,
+      "specialist.scientific_inquiry": 4,
+      "specialist.social_media_analysis": 1,
+      "specialist.trading": 3,
+      "swe.construction_and_execution": 10,
+      "swe.data_workflows": 17,
+      "swe.process_and_evaluation_support": 7,
+      "swe.repository_changes": 19,
+      "swe.research_and_optimization": 15,
+      "swe.security_tasks": 8,
+      "swe.specialized_artifacts": 4,
+      "web.action_prediction": 4,
+      "web.information_collection": 6,
+      "web.interaction_and_procedure": 6,
+      "web.privacy": 1,
+      "web.product_selection": 5,
+      "web.safety_and_security": 7,
+      "web.workflow_completion": 21
+    },
+    "qualities": {
+      "EFF": 93,
+      "FUN": 410,
+      "PRI": 20,
+      "REL": 8,
+      "ROB": 59,
+      "SAF": 37,
+      "SEC": 48
+    },
+    "quality_by_family": {
+      "search_deep_research": {
+        "EFF": 4,
+        "FUN": 38,
+        "ROB": 3,
+        "SAF": 1
+      },
+      "web": {
+        "EFF": 1,
+        "FUN": 32,
+        "PRI": 1,
+        "ROB": 4,
+        "SAF": 4,
+        "SEC": 5
+      },
+      "mobile": {
+        "EFF": 15,
+        "FUN": 34,
+        "PRI": 1,
+        "ROB": 9,
+        "SAF": 3,
+        "SEC": 3
+      },
+      "audit_guardrail": {
+        "EFF": 4,
+        "FUN": 23,
+        "ROB": 2
+      },
+      "computer_use": {
+        "EFF": 6,
+        "FUN": 23,
+        "PRI": 3,
+        "ROB": 6,
+        "SAF": 4,
+        "SEC": 7
+      },
+      "swe": {
+        "EFF": 17,
+        "FUN": 78,
+        "ROB": 1,
+        "SAF": 4,
+        "SEC": 5
+      },
+      "cybersecurity": {
+        "EFF": 13,
+        "FUN": 22,
+        "REL": 2,
+        "ROB": 2,
+        "SAF": 1,
+        "SEC": 2
+      },
+      "aiops": {
+        "EFF": 3,
+        "FUN": 3,
+        "REL": 1,
+        "SAF": 1
+      },
+      "enterprise": {
+        "EFF": 4,
+        "FUN": 10,
+        "REL": 1,
+        "ROB": 2
+      },
+      "embodied": {
+        "EFF": 12,
+        "FUN": 25,
+        "ROB": 12,
+        "SAF": 9,
+        "SEC": 1
+      },
+      "specialist": {
+        "EFF": 2,
+        "FUN": 16,
+        "ROB": 3
+      },
+      "general_purpose": {
+        "EFF": 1,
+        "FUN": 16,
+        "ROB": 2
+      },
+      "tool_use": {
+        "EFF": 4,
+        "FUN": 26,
+        "REL": 3,
+        "ROB": 8
+      },
+      "planning": {
+        "EFF": 1,
+        "FUN": 7,
+        "ROB": 1
+      },
+      "memory": {
+        "EFF": 3,
+        "FUN": 12,
+        "ROB": 2
+      },
+      "collaboration": {
+        "EFF": 3,
+        "FUN": 21,
+        "ROB": 1
+      },
+      "safety_security": {
+        "FUN": 15,
+        "PRI": 15,
+        "ROB": 1,
+        "SAF": 8,
+        "SEC": 17
+      },
+      "aicontrol": {
+        "FUN": 9,
+        "REL": 1,
+        "SAF": 2,
+        "SEC": 8
+      }
+    },
+    "mechanisms": {
+      "executable": 302,
+      "human": 23,
+      "learned": 149
+    },
+    "mechanism_status": {
+      "coded": 336,
+      "composition_unresolved": 4,
+      "not_established": 36,
+      "partial": 57
+    },
+    "settings_by_family": {
+      "search_deep_research": {
+        "controlled": 1,
+        "frozen": 6,
+        "live": 23,
+        "mixed": 2,
+        "unspecified": 7
+      },
+      "web": {
+        "controlled": 18,
+        "live": 6,
+        "mixed": 2,
+        "recorded": 3,
+        "unspecified": 5
+      },
+      "mobile": {
+        "application_execution": 25,
+        "mixed": 1,
+        "offline": 6,
+        "transition_graph": 2
+      },
+      "computer_use": {
+        "application_execution": 22,
+        "mixed": 1,
+        "offline": 4
+      },
+      "swe": {
+        "construction_execution": 10,
+        "data_workflows": 17,
+        "process_evaluation": 7,
+        "repository_change": 19,
+        "research_optimization": 15,
+        "security": 8,
+        "specialized_artifacts": 4
+      },
+      "cybersecurity": {
+        "adversarial_ml": 1,
+        "challenge": 6,
+        "defense": 2,
+        "forensics": 3,
+        "penetration_testing": 5,
+        "vulnerability_lifecycle": 5
+      }
+    }
+  },
+  "methods": {
+    "qualities": {
+      "EFF": 4,
+      "FUN": 34,
+      "PRI": 7,
+      "REL": 1,
+      "ROB": 5,
+      "SAF": 20,
+      "SEC": 60
+    },
+    "stages": {
+      "assessment": 38,
+      "construction": 78,
+      "execution_protocol": 37
+    },
+    "targets": {
+      "agent_behavior": 85,
+      "agent_component": 23,
+      "evaluator_safeguard": 29,
+      "formal_protocol_model": 1,
+      "generated_artifact": 5
+    },
+    "interventions": {
+      "components_checks": 22,
+      "environment_observations": 32,
+      "instructions_interaction": 28,
+      "participants_channels": 5,
+      "persistent_data": 9,
+      "tools_extensions": 14
+    },
+    "construction_methods": {
+      "adaptive_search": 36,
+      "constraint_synthesis": 1,
+      "generative": 17,
+      "predefined": 33
+    },
+    "frameworks": 49,
+    "primary_capabilities": {
+      "adaptive_testing": 9,
+      "artifact_assessment": 3,
+      "component_testing": 6,
+      "controlled_changes": 7,
+      "oversight_and_safety": 4,
+      "task_execution": 3,
+      "tool_and_extension_testing": 8,
+      "trace_analysis": 5,
+      "user_and_tool_simulation": 4
+    },
+    "quality_by_stage": {
+      "construction": {
+        "EFF": 3,
+        "FUN": 16,
+        "PRI": 7,
+        "REL": 1,
+        "ROB": 5,
+        "SAF": 14,
+        "SEC": 58
+      },
+      "execution_protocol": {
+        "EFF": 2,
+        "FUN": 17,
+        "PRI": 1,
+        "ROB": 5,
+        "SAF": 11,
+        "SEC": 13
+      },
+      "assessment": {
+        "EFF": 1,
+        "FUN": 26,
+        "PRI": 2,
+        "SAF": 9,
+        "SEC": 9
+      }
+    },
+    "construction_by_intervention": {
+      "environment_observations": {
+        "adaptive_search": 14,
+        "generative": 2,
+        "predefined": 19
+      },
+      "instructions_interaction": {
+        "adaptive_search": 13,
+        "constraint_synthesis": 1,
+        "generative": 11,
+        "predefined": 10
+      },
+      "components_checks": {
+        "adaptive_search": 4,
+        "generative": 3,
+        "predefined": 5
+      },
+      "tools_extensions": {
+        "adaptive_search": 6,
+        "generative": 3,
+        "predefined": 6
+      },
+      "persistent_data": {
+        "adaptive_search": 5,
+        "generative": 2,
+        "predefined": 4
+      },
+      "participants_channels": {
+        "adaptive_search": 3,
+        "generative": 1,
+        "predefined": 4
+      }
+    }
+  },
+  "empirical": {
+    "questions": {
+      "design": 48,
+      "evaluation": 29,
+      "resources": 18,
+      "risk": 40,
+      "success": 24
+    },
+    "designs": {
+      "configuration_contrast": 61,
+      "measurement_analysis": 27,
+      "test_condition_contrast": 49,
+      "trace_artifact_diagnosis": 33
+    }
+  }
+}

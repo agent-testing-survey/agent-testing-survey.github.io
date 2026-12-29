@@ -1,0 +1,539 @@
+{
+  "Xiang_2020_CVPR": {
+    "bibkey": "Xiang_2020_CVPR",
+    "reference_number": 459,
+    "title": "SAPIEN: A SimulAted Part-Based Interactive ENvironment",
+    "authors": [
+      "Fanbo Xiang",
+      "Yuzhe Qin",
+      "Kaichun Mo",
+      "Yikuan Xia",
+      "Hao Zhu",
+      "Fangchen Liu",
+      "Minghua Liu",
+      "Hanxiao Jiang",
+      "Yifu Yuan",
+      "He Wang",
+      "Li Yi",
+      "Angel X. Chang",
+      "Leonidas J. Guibas",
+      "Hao Su"
+    ],
+    "authors_truncated": false,
+    "year": 2020,
+    "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern recognition (CVPR)",
+    "bibtex_type": "InProceedings",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "barr2015oracle": {
+    "bibkey": "barr2015oracle",
+    "reference_number": 26,
+    "title": "The Oracle Problem in Software Testing: A Survey",
+    "authors": [
+      "Earl T. Barr",
+      "Mark Harman",
+      "Phil McMinn",
+      "Muzammil Shahbaz",
+      "Shin Yoo"
+    ],
+    "authors_truncated": false,
+    "year": 2015,
+    "venue": "IEEE Transactions on Software Engineering",
+    "bibtex_type": "article",
+    "doi": "10.1109/TSE.2014.2372785",
+    "url": "https://doi.org/10.1109/TSE.2014.2372785",
+    "url_basis": "doi"
+  },
+  "bass2012software": {
+    "bibkey": "bass2012software",
+    "reference_number": 28,
+    "title": "Software architecture in practice",
+    "authors": [
+      "Len Bass"
+    ],
+    "authors_truncated": false,
+    "year": 2012,
+    "venue": null,
+    "bibtex_type": "book",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "chhabra2025agentic": {
+    "bibkey": "chhabra2025agentic",
+    "reference_number": 72,
+    "title": "Agentic AI Security: Threats, Defenses, Evaluation, and Open Challenges",
+    "authors": [
+      "Anshuman Chhabra",
+      "Shrestha Datta",
+      "Shahriar Kabir Nahin",
+      "Prasant Mohapatra"
+    ],
+    "authors_truncated": false,
+    "year": 2026,
+    "venue": "IEEE Access",
+    "bibtex_type": "article",
+    "doi": "10.1109/ACCESS.2026.3675554",
+    "url": "https://doi.org/10.1109/ACCESS.2026.3675554",
+    "url_basis": "doi"
+  },
+  "chinchilla2027production": {
+    "bibkey": "chinchilla2027production",
+    "reference_number": 74,
+    "title": "Production-oriented evaluation and testing of LLM-based agents: A systematic literature review",
+    "authors": [
+      "Carlos Chinchilla Corbacho",
+      "Daniel H. de la Iglesia",
+      "André Sales Mendes",
+      "Diego M. Jiménez-Bravo",
+      "Alfonso J. López Rivero"
+    ],
+    "authors_truncated": false,
+    "year": 2027,
+    "venue": "Information and Software Technology",
+    "bibtex_type": "article",
+    "doi": "10.1016/j.infsof.2026.108390",
+    "url": "https://doi.org/10.1016/j.infsof.2026.108390",
+    "url_basis": "doi"
+  },
+  "guo2024large": {
+    "bibkey": "guo2024large",
+    "reference_number": 134,
+    "title": "Large language model based multi-agents: A survey of progress and challenges",
+    "authors": [
+      "Taicheng Guo",
+      "Xiuying Chen",
+      "Yaqi Wang",
+      "Ruidi Chang",
+      "Shichao Pei",
+      "Nitesh V Chawla",
+      "Olaf Wiest",
+      "Xiangliang Zhang"
+    ],
+    "authors_truncated": false,
+    "year": 2024,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2402.01680",
+    "url_basis": "bibtex_url"
+  },
+  "guo2025coverageguided": {
+    "bibkey": "guo2025coverageguided",
+    "reference_number": 132,
+    "title": "Coverage-Guided Testing for Deep Learning Models: A Comprehensive Survey",
+    "authors": [
+      "Hongjing Guo",
+      "Chuanqi Tao",
+      "Zhiqiu Huang",
+      "Weiqin Zou"
+    ],
+    "authors_truncated": false,
+    "year": 2025,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2507.00496",
+    "url_basis": "bibtex_url"
+  },
+  "iso25010_2023": {
+    "bibkey": "iso25010_2023",
+    "reference_number": 160,
+    "title": "ISO/IEC 25010:2023: Systems and Software Engineering—Systems and Software Quality Requirements and Evaluation (SQuaRE)—Product Quality Model",
+    "authors": [
+      "ISO/IEC"
+    ],
+    "authors_truncated": false,
+    "year": 2023,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://www.iso.org/standard/78176.html",
+    "url_basis": "bibtex_url"
+  },
+  "kolve2017ai2": {
+    "bibkey": "kolve2017ai2",
+    "reference_number": 197,
+    "title": "Ai2-thor: An interactive 3d environment for visual ai",
+    "authors": [
+      "Eric Kolve",
+      "Roozbeh Mottaghi",
+      "Winson Han",
+      "Eli VanderBilt",
+      "Luca Weihs",
+      "Alvaro Herrasti",
+      "Matt Deitke",
+      "Kiana Ehsani",
+      "Daniel Gordon",
+      "Yuke Zhu"
+    ],
+    "authors_truncated": true,
+    "year": 2017,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1712.05474",
+    "url_basis": "bibtex_url"
+  },
+  "mo2024trembling": {
+    "bibkey": "mo2024trembling",
+    "reference_number": 296,
+    "title": "A trembling house of cards? mapping adversarial attacks against language agents",
+    "authors": [
+      "Lingbo Mo",
+      "Zeyi Liao",
+      "Boyuan Zheng",
+      "Yu Su",
+      "Chaowei Xiao",
+      "Huan Sun"
+    ],
+    "authors_truncated": false,
+    "year": 2024,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2402.10196",
+    "url_basis": "bibtex_url"
+  },
+  "mohammadi2025evaluation": {
+    "bibkey": "mohammadi2025evaluation",
+    "reference_number": 297,
+    "title": "Evaluation and Benchmarking of LLM Agents: A Survey",
+    "authors": [
+      "Mahmoud Mohammadi",
+      "Yipeng Li",
+      "Jane Lo",
+      "Wendy Yip"
+    ],
+    "authors_truncated": false,
+    "year": 2025,
+    "venue": "Proceedings of the 31st ACM SIGKDD conference on knowledge discovery and data mining v. 2",
+    "bibtex_type": "inproceedings",
+    "doi": "10.1145/3711896.3736570",
+    "url": "https://doi.org/10.1145/3711896.3736570",
+    "url_basis": "doi"
+  },
+  "nageshwaran2027benchmarking": {
+    "bibkey": "nageshwaran2027benchmarking",
+    "reference_number": 304,
+    "title": "Large language model agent evaluation and benchmarking: a systematic survey, meta-taxonomy, and critical research roadmap",
+    "authors": [
+      "Vinoth Nageshwaran",
+      "Soundararajan Ezekiel",
+      "Tin T. Tran",
+      "V. Lakshmi Narasimhan"
+    ],
+    "authors_truncated": false,
+    "year": 2027,
+    "venue": "Artificial Intelligence Review",
+    "bibtex_type": "article",
+    "doi": "10.1007/s10462-026-11678-4",
+    "url": "https://doi.org/10.1007/s10462-026-11678-4",
+    "url_basis": "doi"
+  },
+  "puig2018virtualhome": {
+    "bibkey": "puig2018virtualhome",
+    "reference_number": 330,
+    "title": "Virtualhome: Simulating household activities via programs",
+    "authors": [
+      "Xavier Puig",
+      "Kevin Ra",
+      "Marko Boben",
+      "Jiaman Li",
+      "Tingwu Wang",
+      "Sanja Fidler",
+      "Antonio Torralba"
+    ],
+    "authors_truncated": false,
+    "year": 2018,
+    "venue": "Proceedings of the IEEE conference on computer vision and pattern recognition",
+    "bibtex_type": "inproceedings",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "segura2016metamorphic": {
+    "bibkey": "segura2016metamorphic",
+    "reference_number": 350,
+    "title": "A Survey on Metamorphic Testing",
+    "authors": [
+      "Sergio Segura",
+      "Gordon Fraser",
+      "Ana B. Sánchez",
+      "Antonio Ruiz-Cortés"
+    ],
+    "authors_truncated": false,
+    "year": 2016,
+    "venue": "IEEE Transactions on Software Engineering",
+    "bibtex_type": "article",
+    "doi": "10.1109/TSE.2016.2532875",
+    "url": "https://doi.org/10.1109/TSE.2016.2532875",
+    "url_basis": "doi"
+  },
+  "sumers2023cognitive": {
+    "bibkey": "sumers2023cognitive",
+    "reference_number": 382,
+    "title": "Cognitive architectures for language agents",
+    "authors": [
+      "Theodore Sumers",
+      "Shunyu Yao",
+      "Karthik R Narasimhan",
+      "Thomas L Griffiths"
+    ],
+    "authors_truncated": false,
+    "year": 2023,
+    "venue": "Transactions on Machine Learning Research",
+    "bibtex_type": "article",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "tang2024prioritizing": {
+    "bibkey": "tang2024prioritizing",
+    "reference_number": 392,
+    "title": "Prioritizing safeguarding over autonomy: Risks of llm agents for science",
+    "authors": [
+      "Xiangru Tang",
+      "Qiao Jin",
+      "Kunlun Zhu",
+      "Tongxin Yuan",
+      "Yichi Zhang",
+      "Wangchunshu Zhou",
+      "Meng Qu",
+      "Yilun Zhao",
+      "Jian Tang",
+      "Zhuosheng Zhang"
+    ],
+    "authors_truncated": true,
+    "year": 2024,
+    "venue": "ICLR 2024 workshop on large language model (LLM) agents",
+    "bibtex_type": "inproceedings",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "tao2024maniskill3": {
+    "bibkey": "tao2024maniskill3",
+    "reference_number": 394,
+    "title": "Maniskill3: Gpu parallelized robotics simulation and rendering for generalizable embodied ai",
+    "authors": [
+      "Stone Tao",
+      "Fanbo Xiang",
+      "Arth Shukla",
+      "Yuzhe Qin",
+      "Xander Hinrichsen",
+      "Xiaodi Yuan",
+      "Chen Bao",
+      "Xinsong Lin",
+      "Yulin Liu",
+      "Tse-kai Chan"
+    ],
+    "authors_truncated": true,
+    "year": 2024,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2410.00425",
+    "url_basis": "bibtex_url"
+  },
+  "wang2024survey": {
+    "bibkey": "wang2024survey",
+    "reference_number": 416,
+    "title": "A survey on large language model based autonomous agents",
+    "authors": [
+      "Lei Wang",
+      "Chen Ma",
+      "Xueyang Feng",
+      "Zeyu Zhang",
+      "Hao Yang",
+      "Jingsen Zhang",
+      "Zhiyuan Chen",
+      "Jiakai Tang",
+      "Xu Chen",
+      "Yankai Lin"
+    ],
+    "authors_truncated": true,
+    "year": 2024,
+    "venue": "Frontiers of Computer Science",
+    "bibtex_type": "article",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "wang2025sdlcsurvey": {
+    "bibkey": "wang2025sdlcsurvey",
+    "reference_number": 414,
+    "title": "Software Development Life Cycle Perspective: A Survey of Benchmarks for Code Large Language Models and Agents",
+    "authors": [
+      "Kaixin Wang",
+      "Tianlin Li",
+      "Xiaoyu Zhang",
+      "Chong Wang",
+      "Weisong Sun",
+      "Yang Liu",
+      "Aishan Liu",
+      "Xianglong Liu",
+      "Chao Shen",
+      "Bin Shi"
+    ],
+    "authors_truncated": false,
+    "year": 2025,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2505.05283",
+    "url_basis": "bibtex_url"
+  },
+  "wohlin2014guidelines": {
+    "bibkey": "wohlin2014guidelines",
+    "reference_number": 446,
+    "title": "Guidelines for snowballing in systematic literature studies and a replication in software engineering",
+    "authors": [
+      "Claes Wohlin"
+    ],
+    "authors_truncated": false,
+    "year": 2014,
+    "venue": "Proceedings of the 18th international conference on evaluation and assessment in software engineering",
+    "bibtex_type": "inproceedings",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "xi2025rise": {
+    "bibkey": "xi2025rise",
+    "reference_number": 457,
+    "title": "The rise and potential of large language model based agents: A survey",
+    "authors": [
+      "Zhiheng Xi",
+      "Wenxiang Chen",
+      "Xin Guo",
+      "Wei He",
+      "Yiwen Ding",
+      "Boyang Hong",
+      "Ming Zhang",
+      "Junzhe Wang",
+      "Senjie Jin",
+      "Enyu Zhou"
+    ],
+    "authors_truncated": true,
+    "year": 2025,
+    "venue": "Science China Information Sciences",
+    "bibtex_type": "article",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "yan2025beyond": {
+    "bibkey": "yan2025beyond",
+    "reference_number": 483,
+    "title": "Beyond self-talk: A communication-centric survey of llm-based multi-agent systems",
+    "authors": [
+      "Bingyu Yan",
+      "Zhibo Zhou",
+      "Litian Zhang",
+      "Lian Zhang",
+      "Ziyi Zhou",
+      "Dezhuang Miao",
+      "Zhoujun Li",
+      "Chaozhuo Li",
+      "Xiaoming Zhang"
+    ],
+    "authors_truncated": false,
+    "year": 2025,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2502.14321",
+    "url_basis": "bibtex_url"
+  },
+  "yao2022react": {
+    "bibkey": "yao2022react",
+    "reference_number": 503,
+    "title": "React: Synergizing reasoning and acting in language models",
+    "authors": [
+      "Shunyu Yao",
+      "Jeffrey Zhao",
+      "Dian Yu",
+      "Nan Du",
+      "Izhak Shafran",
+      "Karthik Narasimhan",
+      "Yuan Cao"
+    ],
+    "authors_truncated": false,
+    "year": 2022,
+    "venue": null,
+    "bibtex_type": "misc",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2210.03629",
+    "url_basis": "bibtex_url"
+  },
+  "yehudai2026evaluation": {
+    "bibkey": "yehudai2026evaluation",
+    "reference_number": 507,
+    "title": "A Survey on Evaluation of LLM-based Agents",
+    "authors": [
+      "Asaf Yehudai",
+      "Lilach Eden",
+      "Alan Li",
+      "Guy Uziel",
+      "Yilun Zhao",
+      "Roy Bar-Haim",
+      "Arman Cohan",
+      "Michal Shmueli-Scheuer"
+    ],
+    "authors_truncated": false,
+    "year": 2026,
+    "venue": "Findings of the association for computational linguistics: ACL 2026",
+    "bibtex_type": "inproceedings",
+    "doi": "10.18653/v1/2026.findings-acl.1330",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.1330",
+    "url_basis": "doi"
+  },
+  "zhang2020machine": {
+    "bibkey": "zhang2020machine",
+    "reference_number": 536,
+    "title": "Machine learning testing: Survey, landscapes and horizons",
+    "authors": [
+      "Jie M Zhang",
+      "Mark Harman",
+      "Lei Ma",
+      "Yang Liu"
+    ],
+    "authors_truncated": false,
+    "year": 2020,
+    "venue": "IEEE Transactions on Software Engineering",
+    "bibtex_type": "article",
+    "doi": null,
+    "url": null,
+    "url_basis": null
+  },
+  "zheng2023judging": {
+    "bibkey": "zheng2023judging",
+    "reference_number": 558,
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "authors": [
+      "Lianmin Zheng",
+      "Wei-Lin Chiang",
+      "Ying Sheng",
+      "Siyuan Zhuang",
+      "Zhanghao Wu",
+      "Yonghao Zhuang",
+      "Zi Lin",
+      "Zhuohan Li",
+      "Dacheng Li",
+      "Eric P. Xing",
+      "Hao Zhang",
+      "Joseph E. Gonzalez",
+      "Ion Stoica"
+    ],
+    "authors_truncated": false,
+    "year": 2023,
+    "venue": "Advances in neural information processing systems",
+    "bibtex_type": "inproceedings",
+    "doi": null,
+    "url": "https://arxiv.org/abs/2306.05685",
+    "url_basis": "bibtex_url"
+  }
+}

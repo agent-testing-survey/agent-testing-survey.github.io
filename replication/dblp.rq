@@ -1,0 +1,30 @@
+PREFIX dblp: <https://dblp.org/rdf/schema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT DISTINCT ?title ?venue ?doi ?year
+       (GROUP_CONCAT(DISTINCT ?author_label; separator="; ") AS ?authors)
+WHERE {
+  ?paper dblp:title ?title .
+  ?paper dblp:publishedIn ?venue .
+  ?paper dblp:doi ?doi .
+  ?paper dblp:yearOfPublication ?year .
+  ?paper dblp:authoredBy ?author .
+  ?author rdfs:label ?author_label .
+
+  BIND(LCASE(?title) AS ?title_lower)
+
+  FILTER(CONTAINS(?title_lower, "agent"))
+
+  FILTER(?year >= "2022"^^xsd:gYear)
+
+  FILTER((CONTAINS(?title_lower, "evaluat")) ||
+         (CONTAINS(?title_lower, "benchmark")) ||
+         (CONTAINS(?title_lower, "test")) ||
+         (CONTAINS(?title_lower, "verif")) ||
+         (CONTAINS(?title_lower, "validat")) ||
+         (CONTAINS(?title_lower, "attack")) ||
+         (CONTAINS(?title_lower, "red") && CONTAINS(?title_lower, "team")) ||
+         (CONTAINS(?title_lower, "redteam")))
+}
+GROUP BY ?title ?venue ?doi ?year
